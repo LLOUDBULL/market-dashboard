@@ -1,27 +1,27 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "mood": "risk-on",
   "stocks": {
-    "SPX": {"price": 7297, "change": 1.60},
-    "SPY": {"price": 728.32, "change": 1.62},
-    "QQQ": {"price": 650.99, "change": 2.69},
+    "SPX": {"price": 7297.49, "change": 1.60},
+    "SPY": {"price": 728.50, "change": 1.65},
+    "QQQ": {"price": 650.90, "change": 2.67},
     "VIX": {"price": 23.81, "change": -11.16},
-    "TSLA": {"price": 400.00, "change": 5.22, "rsi_prev": 50, "rsi_current": 56, "volume": 10300000000, "sentiment": "Positive", "driver": "Strong rebound on AI optimism and holiday short-covering; leading mega-caps"},
-    "NVDA": {"price": 150.49, "change": 0.80, "rsi_prev": 37, "rsi_current": 38, "volume": 27200000000, "sentiment": "Neutral", "driver": "Modest gain amid broader tech rebound; still well below recent highs with high volume"}
+    "TSLA": {"price": 400.00, "change": 5.22, "rsi_prev": 50, "rsi_current": 56, "volume": 10640000000, "sentiment": "Positive", "driver": "Strong holiday-session rebound leading mega-caps on discretionary and growth rotation"},
+    "NVDA": {"price": 150.49, "change": 0.80, "rsi_prev": 37, "rsi_current": 38, "volume": 27960000000, "sentiment": "Neutral", "driver": "Modest gain in broader tech rally; high volume but remains well below key moving averages"}
   },
   "crypto": {
-    "total_mcap": 2.08,
-    "TOTAL3": 0.650,
+    "total_mcap": 2.06,
+    "TOTAL3": 0.651,
     "BTC.D": 58.0,
     "USDT.D": 8.4,
-    "USDC.D": 3.3,
-    "OTHERS": 0.185,
-    "ETHBTC": 0.0279,
-    "BTC": {"price": 59950, "change": -1.0, "rsi_prev": 28, "rsi_current": 28, "volume_total": 30, "volume_onchain": 5, "volume_perps": 22, "sentiment": "Negative", "driver": "Lagging equity rebound; remains oversold in extreme fear zone"},
-    "ETH": {"price": 1672, "change": -1.7, "rsi_prev": 29, "rsi_current": 29, "volume_total": 11, "volume_onchain": 1.5, "volume_perps": 8, "sentiment": "Negative", "driver": "Underperforming BTC; ETF outflows continue to weigh"},
-    "SOL": {"price": 72.2, "change": 1.2, "rsi_prev": 33, "rsi_current": 34, "volume_total": 2.5, "volume_onchain": 0.4, "volume_perps": 1.8, "sentiment": "Neutral", "driver": "Relative strength vs majors; still below key averages"},
-    "SUI": {"price": 0.676, "change": 0.4, "rsi_prev": 34, "rsi_current": 36, "volume_total": 0.28, "volume_onchain": 0.03, "volume_perps": 0.2, "sentiment": "Neutral", "driver": "Quiet session; tracking broader altcoin softness"},
-    "SEI": {"price": 0.0383, "change": 2.0, "rsi_prev": 40, "rsi_current": 44, "volume_total": 0.03, "volume_onchain": 0.003, "volume_perps": 0.027, "sentiment": "Neutral", "driver": "Modest bounce; elevated futures volume relative to spot"}
+    "USDC.D": 3.4,
+    "OTHERS": 0.184,
+    "ETHBTC": 0.0277,
+    "BTC": {"price": 59390, "change": -0.7, "rsi_prev": 28, "rsi_current": 26, "volume_total": 16, "volume_onchain": 4, "volume_perps": 10, "sentiment": "Negative", "driver": "Lagging equity rebound; stays oversold in extreme fear with elevated stablecoin dominance"},
+    "ETH": {"price": 1645, "change": -1.4, "rsi_prev": 29, "rsi_current": 27, "volume_total": 7.1, "volume_onchain": 1.2, "volume_perps": 5.5, "sentiment": "Negative", "driver": "Underperforms BTC amid continued risk-off flows and ETF pressure"},
+    "SOL": {"price": 70.40, "change": -1.9, "rsi_prev": 34, "rsi_current": 33, "volume_total": 1.5, "volume_onchain": 0.2, "volume_perps": 0.9, "sentiment": "Negative", "driver": "Tracks broader alt weakness; volume soft relative to majors"},
+    "SUI": {"price": 0.656, "change": -2.2, "rsi_prev": 35, "rsi_current": 34, "volume_total": 0.15, "volume_onchain": 0.02, "volume_perps": 0.06, "sentiment": "Negative", "driver": "Quiet decline in line with altcoin softness"},
+    "SEI": {"price": 0.037, "change": -3.1, "rsi_prev": 42, "rsi_current": 41, "volume_total": 0.02, "volume_onchain": 0.002, "volume_perps": 0.015, "sentiment": "Negative", "driver": "Modest pullback; low volume with no major catalyst"}
   },
-  "takeaways": ["Equities risk-on rebound: SPX +1.6%, QQQ +2.7%, VIX -11%; TSLA +5.2% leads mega-caps", "Crypto lags in extreme fear with BTC/ETH oversold near 28-29 RSI and total mcap flat-to-down", "Broad equity breadth strong; crypto volumes elevated but price action remains defensive"]
+  "takeaways": ["Equities risk-on: SPX +1.6%, QQQ +2.7%, VIX -11%; TSLA +5.2% leads on holiday rebound", "Crypto remains in extreme fear with BTC/ETH oversold near 26-27 RSI and total mcap ~$2.06T down", "Broad equity breadth strong while crypto volumes elevated but prices defensive"]
 }
