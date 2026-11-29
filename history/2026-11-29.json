@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-29",
+  "mood": "risk-on",
+  "stocks": {
+    "SPX": {"price": 7297.49, "change": 1.60},
+    "SPY": {"price": 728.32, "change": 1.62},
+    "QQQ": {"price": 650.99, "change": 2.69},
+    "VIX": {"price": 23.81, "change": -11.16},
+    "TSLA": {"price": 400.00, "change": 5.22, "rsi_prev": 50, "rsi_current": 56.4, "volume": 10640000000, "sentiment": "Positive", "driver": "Strong holiday-session rebound leading mega-caps on discretionary and growth rotation"},
+    "NVDA": {"price": 150.49, "change": 0.80, "rsi_prev": 37, "rsi_current": 38.1, "volume": 28000000000, "sentiment": "Neutral", "driver": "Modest gain in broader tech rally; high volume but remains well below key moving averages"}
+  },
+  "crypto": {
+    "total_mcap": 2.07,
+    "TOTAL3": 0.646,
+    "BTC.D": 58.7,
+    "USDT.D": 8.4,
+    "USDC.D": 3.4,
+    "OTHERS": 0.151,
+    "ETHBTC": 0.0276,
+    "BTC": {"price": 60400, "change": 1.8, "rsi_prev": 26, "rsi_current": 31, "volume_total": 18.5, "volume_onchain": 4.5, "volume_perps": 12, "sentiment": "Neutral", "driver": "Weekend bounce from oversold levels amid extreme fear; tracks equity rebound"},
+    "ETH": {"price": 1667, "change": 1.4, "rsi_prev": 27, "rsi_current": 30, "volume_total": 6.8, "volume_onchain": 1.5, "volume_perps": 5.2, "sentiment": "Neutral", "driver": "Modest recovery with BTC; still deeply oversold on daily RSI"},
+    "SOL": {"price": 72.2, "change": 2.5, "rsi_prev": 33, "rsi_current": 35, "volume_total": 1.9, "volume_onchain": 0.25, "volume_perps": 1.0, "sentiment": "Positive", "driver": "Outperforms majors on weekend strength; volume solid"},
+    "SUI": {"price": 0.663, "change": 1.2, "rsi_prev": 34, "rsi_current": 35, "volume_total": 0.20, "volume_onchain": 0.03, "volume_perps": 0.07, "sentiment": "Neutral", "driver": "Quiet rebound in line with broader alts"},
+    "SEI": {"price": 0.038, "change": 2.7, "rsi_prev": 41, "rsi_current": 42, "volume_total": 0.02, "volume_onchain": 0.005, "volume_perps": 0.07, "sentiment": "Neutral", "driver": "Small bounce; low absolute volume with no major catalyst"}
+  },
+  "takeaways": ["Equities risk-on: SPX +1.6%, QQQ +2.7%, VIX -11%; TSLA +5.2% leads on holiday rebound", "Crypto bounces from extreme fear with BTC +1.8% and oversold RSIs, total mcap ~$2.07T", "Broad equity breadth strong while crypto volumes elevated on the rebound"]
+}
