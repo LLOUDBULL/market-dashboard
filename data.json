@@ -1,27 +1,27 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "mood": "risk-on",
   "stocks": {
-    "SPX": {"price": 7353, "change": 0.76},
-    "SPY": {"price": 733.65, "change": 0.73},
-    "QQQ": {"price": 659.67, "change": 1.33},
-    "VIX": {"price": 22.05, "change": -7.4},
-    "TSLA": {"price": 412.29, "change": 3.07, "rsi_prev": 56, "rsi_current": 62, "volume": 11000000000, "sentiment": "Positive", "driver": "Strong rebound on growth/discretionary rotation and AI/robotics momentum"},
-    "NVDA": {"price": 150.87, "change": 0.25, "rsi_prev": 38, "rsi_current": 40, "volume": 20000000000, "sentiment": "Neutral", "driver": "Mild lift with broader tech; lags mega-cap leaders"}
+    "SPX": {"price": 7405, "change": 0.8},
+    "SPY": {"price": 739.0, "change": 0.83},
+    "QQQ": {"price": 668.7, "change": 1.61},
+    "VIX": {"price": 19.4, "change": -11.7},
+    "TSLA": {"price": 422, "change": 2.0, "rsi_prev": 56, "rsi_current": 62, "volume": 10000000000, "sentiment": "Positive", "driver": "Growth/discretionary rotation plus ongoing AI/robotics momentum."},
+    "NVDA": {"price": 157, "change": 3.0, "rsi_prev": 38, "rsi_current": 42, "volume": 28000000000, "sentiment": "Neutral", "driver": "Tech/semiconductor bid on broader risk-on tape; CEO testimony and model news."}
   },
   "crypto": {
-    "total_mcap": 2.05,
-    "TOTAL3": 0.63,
-    "BTC.D": 58.2,
-    "USDT.D": 9.2,
-    "USDC.D": 3.5,
+    "total_mcap": 2.10,
+    "TOTAL3": 0.65,
+    "BTC.D": 58.0,
+    "USDT.D": 8.3,
+    "USDC.D": 3.3,
     "OTHERS": 0.15,
-    "ETHBTC": 0.028,
-    "BTC": {"price": 58200, "change": -1.5, "rsi_prev": 31, "rsi_current": 28, "volume_total": 28, "volume_onchain": 4, "volume_perps": 22, "sentiment": "Negative", "driver": "Soft on record ETF outflows; tests support near 58k amid extreme fear"},
-    "ETH": {"price": 1640, "change": -1.2, "rsi_prev": 30, "rsi_current": 28, "volume_total": 7, "volume_onchain": 1.5, "volume_perps": 5, "sentiment": "Neutral", "driver": "Tracks BTC lower; remains deeply oversold"},
-    "SOL": {"price": 70.80, "change": 0.5, "rsi_prev": 35, "rsi_current": 34, "volume_total": 1.6, "volume_onchain": 0.2, "volume_perps": 0.9, "sentiment": "Neutral", "driver": "Relative strength vs majors on selective alt bids"},
-    "SUI": {"price": 0.645, "change": -2.0, "rsi_prev": 35, "rsi_current": 32, "volume_total": 0.16, "volume_onchain": 0.03, "volume_perps": 0.06, "sentiment": "Neutral", "driver": "Soft with broader alts; low conviction"},
-    "SEI": {"price": 0.0365, "change": -3.0, "rsi_prev": 42, "rsi_current": 40, "volume_total": 0.04, "volume_onchain": 0.005, "volume_perps": 0.007, "sentiment": "Negative", "driver": "Continues under pressure with thin liquidity"}
+    "ETHBTC": 0.0278,
+    "BTC": {"price": 60700, "change": 4.0, "rsi_prev": 28, "rsi_current": 33, "volume_total": 35, "volume_onchain": 4, "volume_perps": 22, "sentiment": "Neutral", "driver": "Bounce off oversold levels with equity risk-on spillover."},
+    "ETH": {"price": 1690, "change": 3.9, "rsi_prev": 28, "rsi_current": 33, "volume_total": 13, "volume_onchain": 1.5, "volume_perps": 5, "sentiment": "Neutral", "driver": "Tracks BTC higher; still deeply oversold on daily."},
+    "SOL": {"price": 73.5, "change": 4.7, "rsi_prev": 34, "rsi_current": 38, "volume_total": 2.5, "volume_onchain": 0.2, "volume_perps": 0.9, "sentiment": "Neutral", "driver": "Relative strength vs majors on selective alt bids."},
+    "SUI": {"price": 0.682, "change": 5.5, "rsi_prev": 32, "rsi_current": 37, "volume_total": 0.25, "volume_onchain": 0.03, "volume_perps": 0.35, "sentiment": "Positive", "driver": "Outperforming alts on higher volume bounce."},
+    "SEI": {"price": 0.037, "change": 1.5, "rsi_prev": 40, "rsi_current": 42, "volume_total": 0.05, "volume_onchain": 0.005, "volume_perps": 0.05, "sentiment": "Neutral", "driver": "Mild lift with thin liquidity; still lagging."}
   },
-  "takeaways": ["Equities risk-on: QQQ +1.3%, VIX -7.4%; TSLA +3.1% leads", "Crypto lagging with BTC -1.5% and daily RSI ~28 on ETF outflows", "TSLA volume elevated; divergence between stocks and crypto"]
+  "takeaways": ["VIX -11.7% with stocks risk-on (QQQ +1.6%, NVDA leading)", "Crypto daily RSI still oversold (BTC/ETH ~33) despite the bounce", "NVDA volume elevated; crypto perps active on the rebound"]
 }
