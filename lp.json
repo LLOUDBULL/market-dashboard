@@ -1,143 +1,143 @@
 {
-  "updated": "2026-12-04T06:29:14-08:00",
+  "updated": "2026-12-04T08:24:41-08:00",
   "wallets": [
     {
       "label": "0xae2a…d39a",
-      "total": 395.78,
-      "change24h": -12.39,
-      "change24hPct": -3.0,
+      "total": 387.33,
+      "change24h": -20.84,
+      "change24hPct": -5.1,
       "positions": [
         {
           "pair": "WETH/AERO",
           "inRange": false,
-          "value": 206.84,
-          "fees": 2.95,
-          "change24h": -6.0,
-          "change24hPct": -2.8,
+          "value": 201.58,
+          "fees": 2.89,
+          "change24h": -11.32,
+          "change24hPct": -5.2,
           "note": ""
         },
         {
           "pair": "BNKR/WETH",
           "inRange": true,
-          "value": 102.63,
-          "fees": 9.48,
-          "change24h": -2.46,
-          "change24hPct": -2.1,
+          "value": 100.83,
+          "fees": 9.32,
+          "change24h": -4.42,
+          "change24hPct": -3.9,
           "note": ""
         },
         {
           "pair": "WETH/B3",
           "inRange": false,
-          "value": 20.8,
+          "value": 20.45,
           "fees": 0,
-          "change24h": -0.47,
-          "change24hPct": -2.2,
+          "change24h": -0.82,
+          "change24hPct": -3.9,
           "note": ""
         },
         {
           "pair": "WETH/BRETT",
           "inRange": false,
-          "value": 19.75,
+          "value": 19.27,
           "fees": 0,
-          "change24h": -1.7,
-          "change24hPct": -7.9,
+          "change24h": -2.18,
+          "change24hPct": -10.2,
           "note": ""
         },
         {
           "pair": "VIRTUAL/NYKO",
           "inRange": true,
-          "value": 2.21,
+          "value": 2.15,
           "fees": 0,
-          "change24h": -0.12,
-          "change24hPct": -5.1,
+          "change24h": -0.18,
+          "change24hPct": -7.7,
           "note": ""
         },
         {
           "pair": "VIRTUAL/COOKIE",
           "inRange": false,
-          "value": 11.18,
+          "value": 10.98,
           "fees": 0,
-          "change24h": -0.61,
-          "change24hPct": -5.2,
+          "change24h": -0.81,
+          "change24hPct": -6.8,
           "note": ""
         },
         {
           "pair": "WETH/AUKI",
           "inRange": false,
-          "value": 7.25,
-          "fees": 1.22,
-          "change24h": -0.43,
-          "change24hPct": -4.8,
+          "value": 7.24,
+          "fees": 1.21,
+          "change24h": -0.46,
+          "change24hPct": -5.1,
           "note": ""
         },
         {
           "pair": "ALB/WETH",
           "inRange": false,
-          "value": 6.86,
+          "value": 6.93,
           "fees": 0,
-          "change24h": -0.44,
-          "change24hPct": -6.0,
+          "change24h": -0.37,
+          "change24hPct": -5.1,
           "note": ""
         },
         {
           "pair": "KUDAI/WETH",
           "inRange": false,
-          "value": 1.93,
+          "value": 1.9,
           "fees": 0,
-          "change24h": -0.04,
-          "change24hPct": -1.8,
+          "change24h": -0.06,
+          "change24hPct": -3.3,
           "note": ""
         },
         {
           "pair": "WETH/OP",
           "inRange": false,
-          "value": 1.77,
+          "value": 1.73,
           "fees": 0,
-          "change24h": -0.02,
-          "change24hPct": -1.1,
+          "change24h": -0.06,
+          "change24hPct": -3.3,
           "note": ""
         }
       ]
     },
     {
       "label": "0x355b…b53d",
-      "total": 34.88,
-      "change24h": -1.9,
-      "change24hPct": -5.2,
+      "total": 34.26,
+      "change24h": -2.53,
+      "change24hPct": -6.9,
       "positions": [
         {
           "pair": "WETH/COOKIE",
           "inRange": false,
-          "value": 34.61,
+          "value": 34.0,
           "fees": 0,
-          "change24h": -1.89,
-          "change24hPct": -5.2,
+          "change24h": -2.5,
+          "change24hPct": -6.8,
           "note": ""
         }
       ]
     },
     {
       "label": "0x75c6…56eb",
-      "total": 28.0,
-      "change24h": -3.59,
-      "change24hPct": -11.4,
+      "total": 27.55,
+      "change24h": -4.04,
+      "change24hPct": -12.8,
       "positions": [
         {
           "pair": "WETH/COOKIE",
           "inRange": false,
-          "value": 14.53,
+          "value": 14.28,
           "fees": 0,
-          "change24h": -0.79,
-          "change24hPct": -5.2,
+          "change24h": -1.05,
+          "change24hPct": -6.8,
           "note": ""
         },
         {
           "pair": "WETH/VEIL",
           "inRange": true,
-          "value": 7.01,
-          "fees": 5.39,
-          "change24h": -0.34,
-          "change24hPct": -2.6,
+          "value": 6.93,
+          "fees": 5.32,
+          "change24h": -0.49,
+          "change24hPct": -3.8,
           "note": ""
         }
       ]
