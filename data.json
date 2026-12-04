@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "mood": "risk-off",
   "stocks": {
-    "SPX": {"price": 7395, "change": -0.1},
-    "SPY": {"price": 738.6, "change": -0.03},
-    "QQQ": {"price": 671.5, "change": 0.8},
-    "VIX": {"price": 18.7, "change": 1.7},
-    "TSLA": {"price": 426.6, "change": 0.5, "rsi_prev": 62, "rsi_current": 63, "volume": 6400000000, "sentiment": "Positive", "driver": "Relative strength holding above moving averages while broader tech softens"},
-    "NVDA": {"price": 149.8, "change": -1.3, "rsi_prev": 40, "rsi_current": 40, "volume": 27000000000, "sentiment": "Negative", "driver": "Continued downside pressure below key MAs amid AI sector concerns"}
+    "SPX": {"price": 7297, "change": -1.48},
+    "SPY": {"price": 729.0, "change": -1.35},
+    "QQQ": {"price": 656.0, "change": -2.4},
+    "VIX": {"price": 20.5, "change": 11.0},
+    "TSLA": {"price": 411.0, "change": -3.2, "rsi_prev": 63, "rsi_current": 55, "volume": 8000000000, "sentiment": "Negative", "driver": "SpaceX merger uncertainty and broader risk-off selling"},
+    "NVDA": {"price": 139.0, "change": -7.7, "rsi_prev": 40, "rsi_current": 35, "volume": 30000000000, "sentiment": "Negative", "driver": "AI concerns from OpenAI revenue reports, delayed 10-Q, and CEO scrutiny"}
   },
   "crypto": {
-    "total_mcap": 1890000000000,
-    "TOTAL3": 657000000000,
-    "BTC.D": 55.2,
-    "USDT.D": 9.2,
-    "USDC.D": 3.6,
-    "OTHERS": 34.6,
-    "ETHBTC": 0.0305,
-    "BTC": {"price": 51500, "change": -13.5, "rsi_prev": 35, "rsi_current": 32, "volume_total": 97000000000, "volume_onchain": 8000000000, "volume_perps": 60000000000, "sentiment": "Negative", "driver": "Sharp selloff in extreme fear; dominance slipping slightly"},
-    "ETH": {"price": 1573, "change": -6.0, "rsi_prev": 38, "rsi_current": 36, "volume_total": 28000000000, "volume_onchain": 2500000000, "volume_perps": 15000000000, "sentiment": "Negative", "driver": "Following BTC lower but outperforming on relative basis"},
-    "SOL": {"price": 66.7, "change": -8.0, "rsi_prev": 40, "rsi_current": 37, "volume_total": 8200000000, "volume_onchain": 800000000, "volume_perps": 4000000000, "sentiment": "Negative", "driver": "Alt weakness amplified by overall crypto risk-off"},
-    "SUI": {"price": 0.629, "change": -6.3, "rsi_prev": 35, "rsi_current": 33, "volume_total": 630000000, "volume_onchain": 60000000, "volume_perps": 300000000, "sentiment": "Negative", "driver": "Tracking broader altcoin decline on elevated volume"},
-    "SEI": {"price": 0.034, "change": -6.5, "rsi_prev": 38, "rsi_current": 37, "volume_total": 77000000, "volume_onchain": 9000000, "volume_perps": 65000000, "sentiment": "Negative", "driver": "Thin liquidity magnifying downside in risk-off tape"}
+    "total_mcap": 1800000000000,
+    "TOTAL3": 580000000000,
+    "BTC.D": 55.0,
+    "USDT.D": 9.7,
+    "USDC.D": 3.7,
+    "OTHERS": 35.0,
+    "ETHBTC": 0.0315,
+    "BTC": {"price": 49200, "change": -5.0, "rsi_prev": 32, "rsi_current": 18, "volume_total": 82000000000, "volume_onchain": 8000000000, "volume_perps": 60000000000, "sentiment": "Negative", "driver": "Continued selloff in extreme fear; oversold RSI"},
+    "ETH": {"price": 1550, "change": -2.2, "rsi_prev": 36, "rsi_current": 26, "volume_total": 24000000000, "volume_onchain": 2500000000, "volume_perps": 15000000000, "sentiment": "Negative", "driver": "Following BTC but relatively stronger"},
+    "SOL": {"price": 62.5, "change": -6.5, "rsi_prev": 37, "rsi_current": 32, "volume_total": 6400000000, "volume_onchain": 700000000, "volume_perps": 4000000000, "sentiment": "Negative", "driver": "Altcoin weakness in risk-off environment"},
+    "SUI": {"price": 0.61, "change": -3.0, "rsi_prev": 33, "rsi_current": 29, "volume_total": 500000000, "volume_onchain": 50000000, "volume_perps": 300000000, "sentiment": "Negative", "driver": "Tracking alts lower with oversold signals"},
+    "SEI": {"price": 0.0325, "change": -4.0, "rsi_prev": 37, "rsi_current": 32, "volume_total": 30000000, "volume_onchain": 8000000, "volume_perps": 50000000, "sentiment": "Negative", "driver": "Low liquidity amplifying downside"}
   },
-  "takeaways": ["BTC -13.5% drives extreme fear crypto dump; total mcap -11% while equities mixed (QQQ green, VIX up)", "NVDA volume elevated on continued -1.3% slide; TSLA relative strength positive", "ETHBTC rising to 0.0305 as BTC underperforms ETH"]
+  "takeaways": ["NVDA -7.7% on AI/OpenAI fears and filing delay drives tech selloff; VIX up to 20.5", "Crypto in extreme fear with BTC -5% and daily RSI ~18 oversold; total mcap ~$1.8T", "TSLA -3.2% on merger uncertainty amid broad risk-off"]
 }
