@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-05",
+  "mood": "risk-off",
+  "stocks": {
+    "SPX": {"price": 7297, "change": -1.5},
+    "SPY": {"price": 728, "change": -1.5},
+    "QQQ": {"price": 654, "change": -2.6},
+    "VIX": {"price": 21.7, "change": 17},
+    "TSLA": {"price": 410.65, "change": -3.3, "rsi_prev": 63, "rsi_current": 57, "volume": 13000000000, "sentiment": "Negative", "driver": "Broader tech/AI selloff + SpaceX merger uncertainty"},
+    "NVDA": {"price": 138.81, "change": -7.8, "rsi_prev": 40, "rsi_current": 35, "volume": 47000000000, "sentiment": "Negative", "driver": "OpenAI revenue miss fears + semiconductor rout; delayed filings"}
+  },
+  "crypto": {
+    "total_mcap": 1650000000000,
+    "TOTAL3": 550000000000,
+    "BTC.D": 53.0,
+    "USDT.D": 11.0,
+    "USDC.D": 4.4,
+    "OTHERS": 35.0,
+    "ETHBTC": 0.0305,
+    "BTC": {"price": 42800, "change": -16, "rsi_prev": 25, "rsi_current": 13, "volume_total": 115000000000, "volume_onchain": 8000000000, "volume_perps": 70000000000, "sentiment": "Negative", "driver": "Extreme fear cascade + ETF outflows + liquidations"},
+    "ETH": {"price": 1308, "change": -16.5, "rsi_prev": 28, "rsi_current": 18, "volume_total": 43000000000, "volume_onchain": 2000000000, "volume_perps": 25000000000, "sentiment": "Negative", "driver": "Tracking BTC lower with heavy long liquidations"},
+    "SOL": {"price": 55, "change": -15, "rsi_prev": 30, "rsi_current": 21, "volume_total": 10000000000, "volume_onchain": 800000000, "volume_perps": 6000000000, "sentiment": "Negative", "driver": "High-beta alt underperformance in risk-off"},
+    "SUI": {"price": 0.54, "change": -14, "rsi_prev": 32, "rsi_current": 23, "volume_total": 600000000, "volume_onchain": 50000000, "volume_perps": 400000000, "sentiment": "Negative", "driver": "Altcoin weakness + TVL/price correlation"},
+    "SEI": {"price": 0.028, "change": -16, "rsi_prev": 34, "rsi_current": 22, "volume_total": 40000000, "volume_onchain": 10000000, "volume_perps": 70000000, "sentiment": "Negative", "driver": "Low liquidity amplifying downside"}
+  },
+  "takeaways": ["NVDA -7.8% on AI/OpenAI fears drove tech/semis rout; VIX spiked to 21.7", "Crypto in extreme fear (F&G ~9): BTC -16% with daily RSI ~13 deeply oversold", "Unusual volume/options on NVDA; crypto perps liquidations elevated"]
+}
