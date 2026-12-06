@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "mood": "risk-off",
   "stocks": {
-    "SPX": {"price": 7297, "change": -1.5},
-    "SPY": {"price": 728, "change": -1.5},
-    "QQQ": {"price": 654, "change": -2.6},
-    "VIX": {"price": 21.7, "change": 17},
-    "TSLA": {"price": 410.65, "change": -3.3, "rsi_prev": 63, "rsi_current": 57, "volume": 13000000000, "sentiment": "Negative", "driver": "Broader tech/AI selloff + SpaceX merger uncertainty"},
-    "NVDA": {"price": 138.81, "change": -7.8, "rsi_prev": 40, "rsi_current": 35, "volume": 47000000000, "sentiment": "Negative", "driver": "OpenAI revenue miss fears + semiconductor rout; delayed filings"}
+    "SPX": {"price": 7297.07, "change": -1.47},
+    "SPY": {"price": 728.08, "change": -1.50},
+    "QQQ": {"price": 654.41, "change": -2.64},
+    "VIX": {"price": 21.67, "change": 17.39},
+    "TSLA": {"price": 410.65, "change": -3.32, "rsi_prev": 63, "rsi_current": 57, "volume": 12800000000, "sentiment": "Neutral", "driver": "Broader market/tech selloff pressure"},
+    "NVDA": {"price": 138.81, "change": -7.81, "rsi_prev": 40, "rsi_current": 35, "volume": 47500000000, "sentiment": "Negative", "driver": "OpenAI revenue miss + delayed 10-Q + Senate testimony fallout"}
   },
   "crypto": {
-    "total_mcap": 1650000000000,
-    "TOTAL3": 550000000000,
-    "BTC.D": 53.0,
-    "USDT.D": 11.0,
-    "USDC.D": 4.4,
+    "total_mcap": 1700000000000,
+    "TOTAL3": 593000000000,
+    "BTC.D": 54.6,
+    "USDT.D": 10.1,
+    "USDC.D": 4.0,
     "OTHERS": 35.0,
-    "ETHBTC": 0.0305,
-    "BTC": {"price": 42800, "change": -16, "rsi_prev": 25, "rsi_current": 13, "volume_total": 115000000000, "volume_onchain": 8000000000, "volume_perps": 70000000000, "sentiment": "Negative", "driver": "Extreme fear cascade + ETF outflows + liquidations"},
-    "ETH": {"price": 1308, "change": -16.5, "rsi_prev": 28, "rsi_current": 18, "volume_total": 43000000000, "volume_onchain": 2000000000, "volume_perps": 25000000000, "sentiment": "Negative", "driver": "Tracking BTC lower with heavy long liquidations"},
-    "SOL": {"price": 55, "change": -15, "rsi_prev": 30, "rsi_current": 21, "volume_total": 10000000000, "volume_onchain": 800000000, "volume_perps": 6000000000, "sentiment": "Negative", "driver": "High-beta alt underperformance in risk-off"},
-    "SUI": {"price": 0.54, "change": -14, "rsi_prev": 32, "rsi_current": 23, "volume_total": 600000000, "volume_onchain": 50000000, "volume_perps": 400000000, "sentiment": "Negative", "driver": "Altcoin weakness + TVL/price correlation"},
-    "SEI": {"price": 0.028, "change": -16, "rsi_prev": 34, "rsi_current": 22, "volume_total": 40000000, "volume_onchain": 10000000, "volume_perps": 70000000, "sentiment": "Negative", "driver": "Low liquidity amplifying downside"}
+    "ETHBTC": 0.0312,
+    "BTC": {"price": 46100, "change": 7.0, "rsi_prev": 35, "rsi_current": 45, "volume_total": 47000000000, "volume_onchain": null, "volume_perps": 73000000000, "sentiment": "Positive", "driver": "Weekend rebound after extreme fear oversold bounce"},
+    "ETH": {"price": 1444, "change": 9.0, "rsi_prev": 32, "rsi_current": 42, "volume_total": 17000000000, "volume_onchain": null, "volume_perps": 27000000000, "sentiment": "Positive", "driver": "Following BTC higher with stronger alt rotation"},
+    "SOL": {"price": 61.7, "change": 10.0, "rsi_prev": 30, "rsi_current": 40, "volume_total": 4700000000, "volume_onchain": null, "volume_perps": 6500000000, "sentiment": "Positive", "driver": "High-beta recovery in risk-on crypto tape"},
+    "SUI": {"price": 0.59, "change": 6.5, "rsi_prev": 28, "rsi_current": 38, "volume_total": 350000000, "volume_onchain": null, "volume_perps": 1200000000, "sentiment": "Positive", "driver": "Altcoin bounce on broad crypto strength"},
+    "SEI": {"price": 0.0316, "change": 10.6, "rsi_prev": 27, "rsi_current": 35, "volume_total": 20000000, "volume_onchain": null, "volume_perps": 80000000, "sentiment": "Positive", "driver": "Low-cap rebound with market recovery"}
   },
-  "takeaways": ["NVDA -7.8% on AI/OpenAI fears drove tech/semis rout; VIX spiked to 21.7", "Crypto in extreme fear (F&G ~9): BTC -16% with daily RSI ~13 deeply oversold", "Unusual volume/options on NVDA; crypto perps liquidations elevated"]
+  "takeaways": ["NVDA -7.8% on AI revenue fears + filing delay drove risk-off equities; VIX +17% to 21.7", "Crypto rebound: BTC +7% to ~$46.1k after prior extreme oversold; Fear & Greed still low", "Unusual NVDA volume ~$47B; crypto perps elevated on bounce"]
 }
