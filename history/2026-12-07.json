@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "mood": "risk-off",
+  "stocks": {
+    "SPX": {"price": 7210, "change": -1.2},
+    "SPY": {"price": 719.5, "change": -1.2},
+    "QQQ": {"price": 641.5, "change": -1.9},
+    "VIX": {"price": 23.8, "change": 9.5},
+    "TSLA": {"price": 367, "change": -10.7, "rsi_prev": 56, "rsi_current": 43, "volume": 18350000000, "sentiment": "Negative", "driver": "SpaceX merger talks ended over valuation disagreement"},
+    "NVDA": {"price": 129.5, "change": -6.5, "rsi_prev": 39, "rsi_current": 35, "volume": 32500000000, "sentiment": "Negative", "driver": "Delayed 10-Q filing citing material internal control weaknesses"}
+  },
+  "crypto": {
+    "total_mcap": 1760000000000,
+    "TOTAL3": 626000000000,
+    "BTC.D": 54.5,
+    "USDT.D": 9.8,
+    "USDC.D": 3.9,
+    "OTHERS": 35.5,
+    "ETHBTC": 0.0306,
+    "BTC": {"price": 47600, "change": 2.8, "rsi_prev": 22, "rsi_current": 26, "volume_total": 48000000000, "volume_onchain": null, "volume_perps": 75000000000, "sentiment": "Positive", "driver": "Oversold bounce from extreme fear levels"},
+    "ETH": {"price": 1456, "change": 1.0, "rsi_prev": 28, "rsi_current": 30, "volume_total": 15000000000, "volume_onchain": null, "volume_perps": 34000000000, "sentiment": "Neutral", "driver": "Lagging BTC recovery in mixed tape"},
+    "SOL": {"price": 59.7, "change": -3.3, "rsi_prev": 32, "rsi_current": 30, "volume_total": 4200000000, "volume_onchain": null, "volume_perps": 6300000000, "sentiment": "Negative", "driver": "High-beta underperformance vs majors"},
+    "SUI": {"price": 0.59, "change": -0.5, "rsi_prev": 31, "rsi_current": 31, "volume_total": 276000000, "volume_onchain": null, "volume_perps": 50000000, "sentiment": "Neutral", "driver": "Consolidating after prior bounce"},
+    "SEI": {"price": 0.0308, "change": -1.6, "rsi_prev": 28, "rsi_current": 27, "volume_total": 20000000, "volume_onchain": null, "volume_perps": 10000000, "sentiment": "Negative", "driver": "Continued low-cap weakness"}
+  },
+  "takeaways": ["TSLA -10.7% and NVDA -6.5% drove risk-off equities; VIX spiked to ~24", "Crypto mixed: BTC +2.8% oversold bounce while alts lag; Fear & Greed extreme", "Unusual volume/options on NVDA (~$32B) and TSLA (~$18B + high options flow)"]
+}
