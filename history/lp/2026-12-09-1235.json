@@ -1,0 +1,26 @@
+{
+  "updated": "2026-12-09T12:35:39-08:00",
+  "wallets": [
+    {
+      "label": "0xae2a…d39a",
+      "total": 0,
+      "change24h": null,
+      "change24hPct": null,
+      "positions": []
+    },
+    {
+      "label": "0x355b…b53d",
+      "total": 0,
+      "change24h": null,
+      "change24hPct": null,
+      "positions": []
+    },
+    {
+      "label": "0x75c6…56eb",
+      "total": 0,
+      "change24h": null,
+      "change24hPct": null,
+      "positions": []
+    }
+  ]
+}
