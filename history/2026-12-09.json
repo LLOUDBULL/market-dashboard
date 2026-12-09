@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "mood": "risk-off",
+  "stocks": {
+    "SPX": {"price": 7228, "change": -0.40},
+    "SPY": {"price": 721.5, "change": -0.41},
+    "QQQ": {"price": 650.2, "change": 0.08},
+    "VIX": {"price": 21.28, "change": -2.52},
+    "TSLA": {"price": 351.5, "change": -3.6, "rsi_prev": 42, "rsi_current": 40, "volume": 8800000000, "sentiment": "Negative", "driver": "Continuing selloff after SpaceX merger talks collapsed"},
+    "NVDA": {"price": 131.0, "change": 0.9, "rsi_prev": 31.5, "rsi_current": 33, "volume": 20300000000, "sentiment": "Neutral", "driver": "Bounce on delayed 10-Q grace period ending; still weak"}
+  },
+  "crypto": {
+    "total_mcap": 1820000000000,
+    "TOTAL3": 640000000000,
+    "BTC.D": 55.5,
+    "USDT.D": 9.5,
+    "USDC.D": 3.9,
+    "OTHERS": 34.6,
+    "ETHBTC": 0.0298,
+    "BTC": {"price": 49900, "change": 4.5, "rsi_prev": 25.4, "rsi_current": 28, "volume_total": 36000000000, "volume_onchain": null, "volume_perps": 38000000000, "sentiment": "Positive", "driver": "Strong bounce off oversold lows ahead of FOMC"},
+    "ETH": {"price": 1482, "change": 3.0, "rsi_prev": 28.2, "rsi_current": 30, "volume_total": 12700000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Positive", "driver": "Following BTC higher in risk-on crypto tape"},
+    "SOL": {"price": 61.2, "change": 1.5, "rsi_prev": 30.5, "rsi_current": 32, "volume_total": 3200000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Neutral", "driver": "Mild gains lagging majors"},
+    "SUI": {"price": 0.59, "change": 0.2, "rsi_prev": 30, "rsi_current": 30, "volume_total": 220000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Neutral", "driver": "Flat consolidation"},
+    "SEI": {"price": 0.030, "change": -4.0, "rsi_prev": 35, "rsi_current": 32, "volume_total": 20000000, "volume_onchain": null, "volume_perps": 7000000, "sentiment": "Negative", "driver": "Pullback after prior bounce"}
+  },
+  "takeaways": ["Risk-off equities: SPX -0.4%, TSLA -3.6% on merger fallout; VIX ~21.3 ahead of FOMC decision",
+    "Crypto risk-on: BTC +4.5% to ~$50k, total mcap $1.82T, extreme fear still at 5",
+    "NVDA volume elevated ~$20B; TSLA volume below avg"]
+}
