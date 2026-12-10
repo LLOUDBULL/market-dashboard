@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-10",
+  "mood": "risk-off",
+  "stocks": {
+    "SPX": {"price": 7065, "change": -2.67},
+    "SPY": {"price": 705.5, "change": -2.6},
+    "QQQ": {"price": 635.0, "change": -2.8},
+    "VIX": {"price": 25.5, "change": 23.0},
+    "TSLA": {"price": 346.3, "change": -0.7, "rsi_prev": 40, "rsi_current": 38, "volume": 7500000000, "sentiment": "Neutral", "driver": "Holding up better than megacaps amid broad risk-off; merger speculation faded"},
+    "NVDA": {"price": 126.4, "change": -4.8, "rsi_prev": 33, "rsi_current": 28, "volume": 25000000000, "sentiment": "Negative", "driver": "10-Q warnings + Nscale data-center financing pause + higher-rate fears hitting AI names"}
+  },
+  "crypto": {
+    "total_mcap": 1760000000000,
+    "TOTAL3": 625000000000,
+    "BTC.D": 54.3,
+    "USDT.D": 9.7,
+    "USDC.D": 4.0,
+    "OTHERS": 35.0,
+    "ETHBTC": 0.031,
+    "BTC": {"price": 47450, "change": -5.0, "rsi_prev": 28, "rsi_current": 31, "volume_total": 35000000000, "volume_onchain": 8000000000, "volume_perps": 38000000000, "sentiment": "Negative", "driver": "Risk-off spillover from equities/Fed; extreme fear persists"},
+    "ETH": {"price": 1470, "change": -2.0, "rsi_prev": 30, "rsi_current": 34, "volume_total": 10500000000, "volume_onchain": 2000000000, "volume_perps": 9000000000, "sentiment": "Negative", "driver": "Following BTC lower, relatively resilient vs alts"},
+    "SOL": {"price": 59.3, "change": -4.0, "rsi_prev": 32, "rsi_current": 33, "volume_total": 3200000000, "volume_onchain": 500000000, "volume_perps": 2500000000, "sentiment": "Negative", "driver": "Broad alt weakness on risk-off tape"},
+    "SUI": {"price": 0.587, "change": -1.5, "rsi_prev": 30, "rsi_current": 33, "volume_total": 220000000, "volume_onchain": null, "volume_perps": 50000000, "sentiment": "Neutral", "driver": "Mild decline, lagging the sharper BTC drop"},
+    "SEI": {"price": 0.0303, "change": -0.5, "rsi_prev": 32, "rsi_current": 32, "volume_total": 36000000, "volume_onchain": null, "volume_perps": 5000000, "sentiment": "Neutral", "driver": "Flat-to-soft near $0.03 support; low conviction volume"}
+  },
+  "takeaways": ["Risk-off equity dump on sticky CPI, hawkish Fed path, and AI financing concerns; NVDA leads with elevated volume and extreme put options", "Crypto follows lower with total mcap ~$1.76T and BTC -5%; daily RSIs remain oversold", "Unusual NVDA options put flow and deeply negative market breadth"]
+}
