@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-11",
+  "mood": "risk-on",
+  "stocks": {
+    "SPX": {"price": 7095, "change": 0.7},
+    "SPY": {"price": 709.1, "change": 0.8},
+    "QQQ": {"price": 642.9, "change": 1.6},
+    "VIX": {"price": 23.0, "change": -10.0},
+    "TSLA": {"price": 350.9, "change": 0.9, "rsi_prev": 38, "rsi_current": 39, "volume": 5000000000, "sentiment": "Neutral", "driver": "Holding relatively firm on broader tech bounce; no major news"},
+    "NVDA": {"price": 128.0, "change": 2.0, "rsi_prev": 28, "rsi_current": 32, "volume": 23000000000, "sentiment": "Neutral", "driver": "Bounce after prior selloff; semis (MU/AVGO) surging on AI/memory momentum"}
+  },
+  "crypto": {
+    "total_mcap": 1740000000000,
+    "TOTAL3": 622000000000,
+    "BTC.D": 54.1,
+    "USDT.D": 9.9,
+    "USDC.D": 4.0,
+    "OTHERS": 35.7,
+    "ETHBTC": 0.0309,
+    "BTC": {"price": 46765, "change": -1.4, "rsi_prev": 28, "rsi_current": 30, "volume_total": 30000000000, "volume_onchain": 8000000000, "volume_perps": 35000000000, "sentiment": "Negative", "driver": "Continued risk-off in crypto despite equity strength; extreme fear persists"},
+    "ETH": {"price": 1446, "change": -1.2, "rsi_prev": 32, "rsi_current": 34, "volume_total": 8600000000, "volume_onchain": 2000000000, "volume_perps": 7000000000, "sentiment": "Negative", "driver": "Tracking BTC lower, relatively resilient vs alts"},
+    "SOL": {"price": 56.7, "change": -3.9, "rsi_prev": 31, "rsi_current": 32, "volume_total": 2700000000, "volume_onchain": 500000000, "volume_perps": 2000000000, "sentiment": "Negative", "driver": "Broader alt weakness on soft crypto tape"},
+    "SUI": {"price": 0.582, "change": -1.1, "rsi_prev": 30, "rsi_current": 32, "volume_total": 186000000, "volume_onchain": null, "volume_perps": 50000000, "sentiment": "Neutral", "driver": "Mild decline, lagging sharper drops elsewhere"},
+    "SEI": {"price": 0.0295, "change": -2.8, "rsi_prev": 32, "rsi_current": 32, "volume_total": 18000000, "volume_onchain": null, "volume_perps": 6000000, "sentiment": "Neutral", "driver": "Soft near $0.03 support on low conviction"}
+  },
+  "takeaways": ["Equities risk-on on tech/semis bounce and VIX collapse; crypto remains soft with total mcap $1.74T and extreme fear", "NVDA volume elevated on bounce; crypto daily RSIs still oversold near 30", "Single biggest story: divergence between equity strength and crypto weakness"]
+}
