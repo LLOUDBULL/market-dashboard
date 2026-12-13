@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "mood": "risk-on",
   "stocks": {
     "SPX": {"price": 7066.17, "change": 0.28},
     "SPY": {"price": 705.29, "change": 0.25},
     "QQQ": {"price": 640.57, "change": 1.26},
     "VIX": {"price": 23.25, "change": -11.36},
-    "TSLA": {"price": 349.17, "change": 0.37, "rsi_prev": 38, "rsi_current": 39, "volume": 10900000000, "sentiment": "Neutral", "driver": "Holding firm on broader tech/semis recovery; no major news"},
-    "NVDA": {"price": 127.53, "change": 1.56, "rsi_prev": 31, "rsi_current": 33, "volume": 34900000000, "sentiment": "Neutral", "driver": "Bounce after AI financing scare; semis (MU/AVGO) leading recovery"}
+    "TSLA": {"price": 349.17, "change": 0.37, "rsi_prev": 38, "rsi_current": 39, "volume": 10900000000, "sentiment": "Neutral", "driver": "Modest hold amid tech recovery; options flow mixed"},
+    "NVDA": {"price": 127.53, "change": 1.56, "rsi_prev": 31, "rsi_current": 33, "volume": 34900000000, "sentiment": "Positive", "driver": "Rebound as most active stock; semis leading"}
   },
   "crypto": {
-    "total_mcap": 1760000000000,
-    "TOTAL3": 575000000000,
-    "BTC.D": 54.4,
-    "USDT.D": 9.7,
+    "total_mcap": 1750000000000,
+    "TOTAL3": 568000000000,
+    "BTC.D": 55.3,
+    "USDT.D": 10.0,
     "USDC.D": 4.0,
-    "OTHERS": 32.0,
-    "ETHBTC": 0.0306,
-    "BTC": {"price": 47700, "change": 2.0, "rsi_prev": 30, "rsi_current": 33, "volume_total": 19000000000, "volume_onchain": 6000000000, "volume_perps": 25000000000, "sentiment": "Neutral", "driver": "Mild bounce in extreme fear; tracking equity risk-on"},
-    "ETH": {"price": 1460, "change": 1.1, "rsi_prev": 34, "rsi_current": 35, "volume_total": 5300000000, "volume_onchain": 1500000000, "volume_perps": 7000000000, "sentiment": "Neutral", "driver": "Following BTC higher, still lagging on ratio"},
-    "SOL": {"price": 57.5, "change": 1.1, "rsi_prev": 30, "rsi_current": 31, "volume_total": 2400000000, "volume_onchain": 500000000, "volume_perps": 1800000000, "sentiment": "Neutral", "driver": "Modest recovery with majors; alts still soft"},
-    "SUI": {"price": 0.58, "change": 0.5, "rsi_prev": 32, "rsi_current": 32, "volume_total": 130000000, "volume_onchain": null, "volume_perps": 50000000, "sentiment": "Neutral", "driver": "Stable near support amid low conviction"},
-    "SEI": {"price": 0.0292, "change": -0.8, "rsi_prev": 32, "rsi_current": 31, "volume_total": 11000000, "volume_onchain": null, "volume_perps": 4000000, "sentiment": "Negative", "driver": "Soft near $0.03 on thin volume"}
+    "OTHERS": 30.4,
+    "ETHBTC": 0.0308,
+    "BTC": {"price": 47950, "change": 0.5, "rsi_prev": 33, "rsi_current": 34, "volume_total": 17000000000, "volume_onchain": 5000000000, "volume_perps": 8000000000, "sentiment": "Neutral", "driver": "Steady in extreme fear; tracking equities"},
+    "ETH": {"price": 1478, "change": 1.2, "rsi_prev": 35, "rsi_current": 36, "volume_total": 6500000000, "volume_onchain": 1500000000, "volume_perps": 3500000000, "sentiment": "Positive", "driver": "Outperforming BTC slightly on ratio"},
+    "SOL": {"price": 57.8, "change": 0.6, "rsi_prev": 31, "rsi_current": 32, "volume_total": 1600000000, "volume_onchain": 400000000, "volume_perps": 750000000, "sentiment": "Neutral", "driver": "Following majors modestly"},
+    "SUI": {"price": 0.582, "change": 0.7, "rsi_prev": 33, "rsi_current": 34, "volume_total": 120000000, "volume_onchain": null, "volume_perps": 50000000, "sentiment": "Neutral", "driver": "Holding near $0.58 support"},
+    "SEI": {"price": 0.030, "change": 2.5, "rsi_prev": 31, "rsi_current": 32, "volume_total": 22000000, "volume_onchain": null, "volume_perps": 21000000, "sentiment": "Positive", "driver": "Bounce on thin volume near lows"}
   },
-  "takeaways": ["Tech/semis bounce + VIX collapse after Thursday selloff (weekly still red for indices)", "NVDA volume elevated on recovery; crypto daily RSIs remain oversold near 30-35 in extreme fear", "Equities mildly risk-on, crypto mixed/flat with total mcap $1.76T"]
+  "takeaways": ["VIX drop -11% with QQQ +1.3% on tech rebound (markets closed Sunday)", "NVDA high volume recovery; crypto still extreme fear with BTC ~$48k", "Mild risk-on equities, crypto mixed/flat"]
 }
