@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14",
+  "mood": "risk-off",
+  "stocks": {
+    "SPX": {"price": 7030, "change": -0.51},
+    "SPY": {"price": 702.0, "change": -0.47},
+    "QQQ": {"price": 637.5, "change": -0.48},
+    "VIX": {"price": 23.7, "change": 1.9},
+    "TSLA": {"price": 366.0, "change": 4.8, "rsi_prev": 39, "rsi_current": 45, "volume": 11500000000, "sentiment": "Positive", "driver": "Model Y price hike news; bucking broader market weakness"},
+    "NVDA": {"price": 126.0, "change": -1.2, "rsi_prev": 33, "rsi_current": 32, "volume": 19000000000, "sentiment": "Negative", "driver": "AI financing concerns and sector selloff pressure"}
+  },
+  "crypto": {
+    "total_mcap": 1710000000000,
+    "TOTAL3": 564000000000,
+    "BTC.D": 55.0,
+    "USDT.D": 10.2,
+    "USDC.D": 4.1,
+    "OTHERS": 30.7,
+    "ETHBTC": 0.0309,
+    "BTC": {"price": 46700, "change": -2.5, "rsi_prev": 34, "rsi_current": 32, "volume_total": 21000000000, "volume_onchain": 4500000000, "volume_perps": 10000000000, "sentiment": "Negative", "driver": "Risk-off with equities; extreme fear persists"},
+    "ETH": {"price": 1445, "change": -2.2, "rsi_prev": 36, "rsi_current": 34, "volume_total": 7700000000, "volume_onchain": 1400000000, "volume_perps": 4000000000, "sentiment": "Negative", "driver": "Following BTC lower; ratio stable"},
+    "SOL": {"price": 56.9, "change": -1.6, "rsi_prev": 32, "rsi_current": 31, "volume_total": 2000000000, "volume_onchain": 350000000, "volume_perps": 900000000, "sentiment": "Negative", "driver": "Alts under pressure with majors"},
+    "SUI": {"price": 0.568, "change": -2.4, "rsi_prev": 34, "rsi_current": 33, "volume_total": 140000000, "volume_onchain": null, "volume_perps": 45000000, "sentiment": "Negative", "driver": "Continued weakness near lows"},
+    "SEI": {"price": 0.0295, "change": -1.7, "rsi_prev": 32, "rsi_current": 31, "volume_total": 16000000, "volume_onchain": null, "volume_perps": 5000000, "sentiment": "Negative", "driver": "Thin volume slide; near recent lows"}
+  },
+  "takeaways": ["Risk-off: SPX -0.5%, VIX +2%; TSLA +4.8% on price hike news is the standout", "NVDA -1.2% with heavy put options amid AI funding concerns", "Crypto down 2-3% in extreme fear; BTC ~$46.7k"]
+}
