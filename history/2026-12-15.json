@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-15",
+  "mood": "risk-off",
+  "stocks": {
+    "SPX": {"price": 6950, "change": -0.5},
+    "SPY": {"price": 693.5, "change": -0.55},
+    "QQQ": {"price": 632.5, "change": 0.1},
+    "VIX": {"price": 24.5, "change": -0.8},
+    "TSLA": {"price": 367.5, "change": 1.3, "rsi_prev": 45, "rsi_current": 45, "volume": 8200000000, "sentiment": "Positive", "driver": "EU FSD approval and Cybertruck news bucking market weakness"},
+    "NVDA": {"price": 120.8, "change": -2.3, "rsi_prev": 32, "rsi_current": 30, "volume": 23000000000, "sentiment": "Negative", "driver": "AI bubble concerns; trading near 52-week lows"}
+  },
+  "crypto": {
+    "total_mcap": 1710000000000,
+    "TOTAL3": 560000000000,
+    "BTC.D": 53.7,
+    "USDT.D": 10.1,
+    "USDC.D": 4.0,
+    "OTHERS": 32.2,
+    "ETHBTC": 0.031,
+    "BTC": {"price": 45500, "change": -2.5, "rsi_prev": 32, "rsi_current": 30, "volume_total": 25000000000, "volume_onchain": 5000000000, "volume_perps": 12000000000, "sentiment": "Negative", "driver": "Risk-off with equities; extreme fear persists"},
+    "ETH": {"price": 1410, "change": -2.7, "rsi_prev": 34, "rsi_current": 32, "volume_total": 8000000000, "volume_onchain": 1500000000, "volume_perps": 4500000000, "sentiment": "Negative", "driver": "Following BTC lower; ratio stable"},
+    "SOL": {"price": 56.2, "change": -1.5, "rsi_prev": 31, "rsi_current": 30, "volume_total": 2200000000, "volume_onchain": 400000000, "volume_perps": 1000000000, "sentiment": "Negative", "driver": "Alts under pressure with majors"},
+    "SUI": {"price": 0.55, "change": -2.5, "rsi_prev": 33, "rsi_current": 31, "volume_total": 150000000, "volume_onchain": null, "volume_perps": 50000000, "sentiment": "Negative", "driver": "Continued weakness near lows"},
+    "SEI": {"price": 0.0288, "change": -2.5, "rsi_prev": 31, "rsi_current": 30, "volume_total": 20000000, "volume_onchain": null, "volume_perps": 8000000, "sentiment": "Negative", "driver": "Thin volume slide; near recent lows"}
+  },
+  "takeaways": ["Risk-off: SPX -0.5%, crypto down 2%+; NVDA near 52w lows with RSI 30 is the key story", "TSLA +1.3% outlier on FSD/Cybertruck news", "Crypto extreme fear persists; BTC ~$45.5k"]
+}
