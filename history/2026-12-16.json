@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "mood": "risk-on",
+  "stocks": {
+    "SPX": {"price": 6980, "change": 1.3},
+    "SPY": {"price": 696.5, "change": 1.2},
+    "QQQ": {"price": 639, "change": 2.0},
+    "VIX": {"price": 24.0, "change": -5.5},
+    "TSLA": {"price": 366, "change": 0.5, "rsi_prev": 45, "rsi_current": 45, "volume": 8000000000, "sentiment": "Neutral", "driver": "Mixed; lagging tech bounce near support"},
+    "NVDA": {"price": 122, "change": 2.5, "rsi_prev": 29, "rsi_current": 30, "volume": 25000000000, "sentiment": "Positive", "driver": "Bounce from oversold RSI near 52w lows"}
+  },
+  "crypto": {
+    "total_mcap": 1620000000000,
+    "TOTAL3": 553000000000,
+    "BTC.D": 54.5,
+    "USDT.D": 10.7,
+    "USDC.D": 4.2,
+    "OTHERS": 0.35,
+    "ETHBTC": 0.031,
+    "BTC": {"price": 43700, "change": -3.8, "rsi_prev": 30, "rsi_current": 28, "volume_total": 32000000000, "volume_onchain": 4000000000, "volume_perps": 15000000000, "sentiment": "Negative", "driver": "ETF outflows and extreme fear continue"},
+    "ETH": {"price": 1350, "change": -4.0, "rsi_prev": 32, "rsi_current": 30, "volume_total": 10000000000, "volume_onchain": 1200000000, "volume_perps": 5000000000, "sentiment": "Negative", "driver": "Following BTC; ratio stable"},
+    "SOL": {"price": 54, "change": -4.0, "rsi_prev": 30, "rsi_current": 28, "volume_total": 2100000000, "volume_onchain": 300000000, "volume_perps": 900000000, "sentiment": "Negative", "driver": "Alts pressured with majors"},
+    "SUI": {"price": 0.527, "change": -3.2, "rsi_prev": 28, "rsi_current": 26, "volume_total": 210000000, "volume_onchain": null, "volume_perps": 47000000, "sentiment": "Negative", "driver": "Oversold near lows; funding negative"},
+    "SEI": {"price": 0.0284, "change": -2.0, "rsi_prev": 32, "rsi_current": 31, "volume_total": 15000000, "volume_onchain": null, "volume_perps": 7000000, "sentiment": "Negative", "driver": "Thin volume; lagging broader decline"}
+  },
+  "takeaways": ["Equities risk-on: SPX +1.3%, QQQ +2%, VIX -5.5%; NVDA bounce from RSI 30 is key", "Crypto remains risk-off: BTC -3.8% to ~$43.7k on ETF outflows, extreme fear", "Divergence: stocks rebound while crypto continues slide"]
+}
