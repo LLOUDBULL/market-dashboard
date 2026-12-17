@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "mood": "risk-on",
   "stocks": {
-    "SPX": {"price": 6980, "change": 1.3},
-    "SPY": {"price": 696.5, "change": 1.2},
-    "QQQ": {"price": 639, "change": 2.0},
-    "VIX": {"price": 24.0, "change": -5.5},
-    "TSLA": {"price": 366, "change": 0.5, "rsi_prev": 45, "rsi_current": 45, "volume": 8000000000, "sentiment": "Neutral", "driver": "Mixed; lagging tech bounce near support"},
-    "NVDA": {"price": 122, "change": 2.5, "rsi_prev": 29, "rsi_current": 30, "volume": 25000000000, "sentiment": "Positive", "driver": "Bounce from oversold RSI near 52w lows"}
+    "SPX": {"price": 7185, "change": 3.0},
+    "SPY": {"price": 718, "change": 3.1},
+    "QQQ": {"price": 665, "change": 4.1},
+    "VIX": {"price": 20.3, "change": -14.0},
+    "TSLA": {"price": 376, "change": 3.5, "rsi_prev": 44, "rsi_current": 49, "volume": 6000000000, "sentiment": "Positive", "driver": "Riding broad tech/chip rally; volume normal"},
+    "NVDA": {"price": 138, "change": 12.0, "rsi_prev": 33, "rsi_current": 43, "volume": 35000000000, "sentiment": "Positive", "driver": "Trump opens door to AI chip sales to China; massive bounce"}
   },
   "crypto": {
-    "total_mcap": 1620000000000,
-    "TOTAL3": 553000000000,
-    "BTC.D": 54.5,
-    "USDT.D": 10.7,
-    "USDC.D": 4.2,
-    "OTHERS": 0.35,
-    "ETHBTC": 0.031,
-    "BTC": {"price": 43700, "change": -3.8, "rsi_prev": 30, "rsi_current": 28, "volume_total": 32000000000, "volume_onchain": 4000000000, "volume_perps": 15000000000, "sentiment": "Negative", "driver": "ETF outflows and extreme fear continue"},
-    "ETH": {"price": 1350, "change": -4.0, "rsi_prev": 32, "rsi_current": 30, "volume_total": 10000000000, "volume_onchain": 1200000000, "volume_perps": 5000000000, "sentiment": "Negative", "driver": "Following BTC; ratio stable"},
-    "SOL": {"price": 54, "change": -4.0, "rsi_prev": 30, "rsi_current": 28, "volume_total": 2100000000, "volume_onchain": 300000000, "volume_perps": 900000000, "sentiment": "Negative", "driver": "Alts pressured with majors"},
-    "SUI": {"price": 0.527, "change": -3.2, "rsi_prev": 28, "rsi_current": 26, "volume_total": 210000000, "volume_onchain": null, "volume_perps": 47000000, "sentiment": "Negative", "driver": "Oversold near lows; funding negative"},
-    "SEI": {"price": 0.0284, "change": -2.0, "rsi_prev": 32, "rsi_current": 31, "volume_total": 15000000, "volume_onchain": null, "volume_perps": 7000000, "sentiment": "Negative", "driver": "Thin volume; lagging broader decline"}
+    "total_mcap": 1740000000000,
+    "TOTAL3": 630000000000,
+    "BTC.D": 53.4,
+    "USDT.D": 9.9,
+    "USDC.D": 4.0,
+    "OTHERS": 0.36,
+    "ETHBTC": 0.0325,
+    "BTC": {"price": 45850, "change": 5.0, "rsi_prev": 28, "rsi_current": 38, "volume_total": 32000000000, "volume_onchain": 5000000000, "volume_perps": 60000000000, "sentiment": "Positive", "driver": "Bounce from extreme fear as equities risk-on spills over"},
+    "ETH": {"price": 1488, "change": 10.5, "rsi_prev": 30, "rsi_current": 45, "volume_total": 13000000000, "volume_onchain": 2000000000, "volume_perps": 35000000000, "sentiment": "Positive", "driver": "Outperforming BTC on risk-on bounce; ETHBTC rising"},
+    "SOL": {"price": 57.8, "change": 7.3, "rsi_prev": 28, "rsi_current": 40, "volume_total": 2100000000, "volume_onchain": 400000000, "volume_perps": 4000000000, "sentiment": "Positive", "driver": "Following majors higher on alt bounce"},
+    "SUI": {"price": 0.576, "change": 9.2, "rsi_prev": 26, "rsi_current": 40, "volume_total": 210000000, "volume_onchain": null, "volume_perps": 300000000, "sentiment": "Positive", "driver": "Strong bounce from oversold levels"},
+    "SEI": {"price": 0.0308, "change": 8.8, "rsi_prev": 31, "rsi_current": 42, "volume_total": 20000000, "volume_onchain": null, "volume_perps": 8000000, "sentiment": "Positive", "driver": "Thin volume but participating in alt recovery"}
   },
-  "takeaways": ["Equities risk-on: SPX +1.3%, QQQ +2%, VIX -5.5%; NVDA bounce from RSI 30 is key", "Crypto remains risk-off: BTC -3.8% to ~$43.7k on ETF outflows, extreme fear", "Divergence: stocks rebound while crypto continues slide"]
+  "takeaways": ["Massive risk-on: NVDA +12% leads chips/tech on Trump China AI chip comments; SPX +3%, VIX crushed to ~20", "Crypto joins the party: ETH +10.5%, BTC +5% bounce from extreme fear/oversold RSI", "Key story is NVDA/chip relief rally; watch if it holds into close and Micron earnings"]
 }
