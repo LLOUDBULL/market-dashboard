@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-17",
+  "mood": "risk-on",
+  "stocks": {
+    "SPX": {"price": 7185, "change": 3.0},
+    "SPY": {"price": 718, "change": 3.1},
+    "QQQ": {"price": 665, "change": 4.1},
+    "VIX": {"price": 20.3, "change": -14.0},
+    "TSLA": {"price": 376, "change": 3.5, "rsi_prev": 44, "rsi_current": 49, "volume": 6000000000, "sentiment": "Positive", "driver": "Riding broad tech/chip rally; volume normal"},
+    "NVDA": {"price": 138, "change": 12.0, "rsi_prev": 33, "rsi_current": 43, "volume": 35000000000, "sentiment": "Positive", "driver": "Trump opens door to AI chip sales to China; massive bounce"}
+  },
+  "crypto": {
+    "total_mcap": 1740000000000,
+    "TOTAL3": 630000000000,
+    "BTC.D": 53.4,
+    "USDT.D": 9.9,
+    "USDC.D": 4.0,
+    "OTHERS": 0.36,
+    "ETHBTC": 0.0325,
+    "BTC": {"price": 45850, "change": 5.0, "rsi_prev": 28, "rsi_current": 38, "volume_total": 32000000000, "volume_onchain": 5000000000, "volume_perps": 60000000000, "sentiment": "Positive", "driver": "Bounce from extreme fear as equities risk-on spills over"},
+    "ETH": {"price": 1488, "change": 10.5, "rsi_prev": 30, "rsi_current": 45, "volume_total": 13000000000, "volume_onchain": 2000000000, "volume_perps": 35000000000, "sentiment": "Positive", "driver": "Outperforming BTC on risk-on bounce; ETHBTC rising"},
+    "SOL": {"price": 57.8, "change": 7.3, "rsi_prev": 28, "rsi_current": 40, "volume_total": 2100000000, "volume_onchain": 400000000, "volume_perps": 4000000000, "sentiment": "Positive", "driver": "Following majors higher on alt bounce"},
+    "SUI": {"price": 0.576, "change": 9.2, "rsi_prev": 26, "rsi_current": 40, "volume_total": 210000000, "volume_onchain": null, "volume_perps": 300000000, "sentiment": "Positive", "driver": "Strong bounce from oversold levels"},
+    "SEI": {"price": 0.0308, "change": 8.8, "rsi_prev": 31, "rsi_current": 42, "volume_total": 20000000, "volume_onchain": null, "volume_perps": 8000000, "sentiment": "Positive", "driver": "Thin volume but participating in alt recovery"}
+  },
+  "takeaways": ["Massive risk-on: NVDA +12% leads chips/tech on Trump China AI chip comments; SPX +3%, VIX crushed to ~20", "Crypto joins the party: ETH +10.5%, BTC +5% bounce from extreme fear/oversold RSI", "Key story is NVDA/chip relief rally; watch if it holds into close and Micron earnings"]
+}
