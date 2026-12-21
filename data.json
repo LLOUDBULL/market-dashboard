@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-21",
   "mood": "risk-on",
   "stocks": {
-    "SPX": {"price": 7301.33, "change": 1.46},
-    "SPY": {"price": 727.5, "change": 1.2},
-    "QQQ": {"price": 678.0, "change": 1.5},
-    "VIX": {"price": 17.39, "change": -14.7},
-    "TSLA": {"price": 393.4, "change": 4.6, "rsi_prev": 50, "rsi_current": 55, "volume": 8000000000, "sentiment": "Positive", "driver": "Mega-cap tech leadership on triple witching rally; strong call volume"},
-    "NVDA": {"price": 141.2, "change": 2.5, "rsi_prev": 44, "rsi_current": 46, "volume": 53000000000, "sentiment": "Positive", "driver": "AI momentum continues despite memory weakness elsewhere; high options activity"}
+    "SPX": {"price": 7342.43, "change": 0.56},
+    "SPY": {"price": 730.5, "change": 0.43},
+    "QQQ": {"price": 676.0, "change": -0.28},
+    "VIX": {"price": 17.03, "change": -2.07},
+    "TSLA": {"price": 395.3, "change": 0.5, "rsi_prev": 55, "rsi_current": 56, "volume": 8000000000, "sentiment": "Positive", "driver": "Positive FSD software feedback and EU approval momentum"},
+    "NVDA": {"price": 141.1, "change": -0.1, "rsi_prev": 46, "rsi_current": 46, "volume": 25000000000, "sentiment": "Neutral", "driver": "Mixed on Senate export controls bill and AI headwinds concerns"}
   },
   "crypto": {
-    "total_mcap": 1770000000000,
+    "total_mcap": 1700000000000,
     "TOTAL3": 580000000000,
-    "BTC.D": 53.5,
-    "USDT.D": 9.6,
-    "USDC.D": 3.9,
-    "OTHERS": 0.13,
+    "BTC.D": 52.9,
+    "USDT.D": 10.0,
+    "USDC.D": 4.1,
+    "OTHERS": 36.5,
     "ETHBTC": 0.033,
-    "BTC": {"price": 47000, "change": 2.6, "rsi_prev": 33, "rsi_current": 37, "volume_total": 22000000000, "volume_onchain": 4000000000, "volume_perps": 15000000000, "sentiment": "Positive", "driver": "Rebound above $47k amid short squeeze; extreme fear lingering"},
-    "ETH": {"price": 1550, "change": 3.1, "rsi_prev": 42, "rsi_current": 49, "volume_total": 9700000000, "volume_onchain": 1800000000, "volume_perps": 7000000000, "sentiment": "Positive", "driver": "Outperforming BTC; ETHBTC rising"},
-    "SOL": {"price": 60.0, "change": 3.5, "rsi_prev": 38, "rsi_current": 43, "volume_total": 2900000000, "volume_onchain": 400000000, "volume_perps": 1100000000, "sentiment": "Positive", "driver": "Following majors higher on alt bounce"},
-    "SUI": {"price": 0.603, "change": 2.5, "rsi_prev": 44, "rsi_current": 46, "volume_total": 193000000, "volume_onchain": null, "volume_perps": 55000000, "sentiment": "Positive", "driver": "Relative strength in AI/agent narrative"},
-    "SEI": {"price": 0.031, "change": 1.7, "rsi_prev": 41, "rsi_current": 48, "volume_total": 17000000, "volume_onchain": null, "volume_perps": 5000000, "sentiment": "Neutral", "driver": "Thin volume lagging majors"}
+    "BTC": {"price": 44771, "change": -4.37, "rsi_prev": 40, "rsi_current": 35, "volume_total": 22100000000, "volume_onchain": 4000000000, "volume_perps": 15000000000, "sentiment": "Negative", "driver": "Broad selloff amid extreme fear (14); liquidations"},
+    "ETH": {"price": 1476, "change": -4.8, "rsi_prev": 45, "rsi_current": 40, "volume_total": 8000000000, "volume_onchain": 1500000000, "volume_perps": 5000000000, "sentiment": "Negative", "driver": "Tracking BTC lower; ETHBTC stable"},
+    "SOL": {"price": 57.13, "change": -5.27, "rsi_prev": 42, "rsi_current": 38, "volume_total": 1800000000, "volume_onchain": 300000000, "volume_perps": 800000000, "sentiment": "Negative", "driver": "Alts underperforming in risk-off crypto session"},
+    "SUI": {"price": 0.56, "change": -5.5, "rsi_prev": 44, "rsi_current": 40, "volume_total": 178000000, "volume_onchain": null, "volume_perps": 50000000, "sentiment": "Negative", "driver": "Following broader crypto weakness"},
+    "SEI": {"price": 0.0294, "change": -5.2, "rsi_prev": 41, "rsi_current": 38, "volume_total": 16000000, "volume_onchain": null, "volume_perps": 5000000, "sentiment": "Negative", "driver": "Thin liquidity amplifying downside"}
   },
-  "takeaways": ["Risk-on equities: SPX +1.5%, VIX crushed to 17.4 on triple witching; TSLA +4.6% leads Mag7", "Crypto rebound: BTC +2.6% to $47k, alts higher, but extreme fear (12) persists; BTC.D ~53.5%", "Key: weekend strength in both; watch Monday open for continuation vs mean reversion"]
+  "takeaways": ["Stocks risk-on: SPX +0.56%, VIX -2% despite QQQ flat/down on tech; Energy leading", "Crypto risk-off: Total mcap -4.9% to $1.70T, BTC -4.4% to $44.8k, Fear & Greed 14 extreme fear", "Divergence: equities higher on rate-cut hopes while crypto sells off hard"]
 }
