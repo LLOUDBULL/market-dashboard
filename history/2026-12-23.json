@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "mood": "risk-on",
+  "stocks": {
+    "SPX": {"price": 7360, "change": 0.59},
+    "SPY": {"price": 732.5, "change": 0.55},
+    "QQQ": {"price": 674.6, "change": 0.82},
+    "VIX": {"price": 15.88, "change": -8.5},
+    "TSLA": {"price": 393.6, "change": 0.4, "rsi_prev": 55, "rsi_current": 55, "volume": 5700000000, "sentiment": "Neutral", "driver": "Mild gains with broader market; no major company-specific news"},
+    "NVDA": {"price": 139.5, "change": 3.4, "rsi_prev": 43, "rsi_current": 45, "volume": 19000000000, "sentiment": "Positive", "driver": "Strong bounce on elevated volume; semis leading tech recovery"}
+  },
+  "crypto": {
+    "total_mcap": 1760000000000,
+    "TOTAL3": 580000000000,
+    "BTC.D": 53.8,
+    "USDT.D": 9.7,
+    "USDC.D": 3.9,
+    "OTHERS": 36.0,
+    "ETHBTC": 0.0322,
+    "BTC": {"price": 47050, "change": 3.9, "rsi_prev": 34, "rsi_current": 42, "volume_total": 34000000000, "volume_onchain": 5000000000, "volume_perps": 25000000000, "sentiment": "Positive", "driver": "Short squeeze bounce amid Extreme Fear"},
+    "ETH": {"price": 1514, "change": 2.6, "rsi_prev": 45, "rsi_current": 47, "volume_total": 12000000000, "volume_onchain": 2000000000, "volume_perps": 8000000000, "sentiment": "Neutral", "driver": "Lagging BTC; ETHBTC soft"},
+    "SOL": {"price": 59.3, "change": 3.1, "rsi_prev": 41, "rsi_current": 44, "volume_total": 3800000000, "volume_onchain": 400000000, "volume_perps": 1000000000, "sentiment": "Positive", "driver": "Broad crypto recovery"},
+    "SUI": {"price": 0.57, "change": 4.0, "rsi_prev": 40, "rsi_current": 44, "volume_total": 270000000, "volume_onchain": null, "volume_perps": 50000000, "sentiment": "Positive", "driver": "Alt bounce with risk-on tape"},
+    "SEI": {"price": 0.0303, "change": 1.7, "rsi_prev": 46, "rsi_current": 46, "volume_total": 22000000, "volume_onchain": null, "volume_perps": 8000000, "sentiment": "Neutral", "driver": "Mild gains on thin volume"}
+  },
+  "takeaways": ["Risk-on session: equities higher with VIX down sharply; crypto bouncing (BTC +3.9%) on short liquidations", "NVDA +3.4% leads on extreme options activity and elevated share volume", "Fear & Greed still Extreme Fear despite the bounce"]
+}
