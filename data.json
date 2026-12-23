@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-22",
-  "mood": "risk-off",
+  "date": "2026-12-23",
+  "mood": "risk-on",
   "stocks": {
-    "SPX": {"price": 7302, "change": -0.6},
-    "SPY": {"price": 727.3, "change": -0.6},
-    "QQQ": {"price": 667.5, "change": -1.5},
-    "VIX": {"price": 17.6, "change": 1.3},
-    "TSLA": {"price": 391.2, "change": -0.1, "rsi_prev": 55, "rsi_current": 55, "volume": 8000000000, "sentiment": "Neutral", "driver": "Flat amid broader tech weakness; no major company-specific news"},
-    "NVDA": {"price": 135.0, "change": -4.5, "rsi_prev": 46, "rsi_current": 47, "volume": 20000000000, "sentiment": "Negative", "driver": "Congress passed bipartisan export controls bill restricting advanced AI chip sales to China"}
+    "SPX": {"price": 7360, "change": 0.59},
+    "SPY": {"price": 732.5, "change": 0.55},
+    "QQQ": {"price": 674.6, "change": 0.82},
+    "VIX": {"price": 15.88, "change": -8.5},
+    "TSLA": {"price": 393.6, "change": 0.4, "rsi_prev": 55, "rsi_current": 55, "volume": 5700000000, "sentiment": "Neutral", "driver": "Mild gains with broader market; no major company-specific news"},
+    "NVDA": {"price": 139.5, "change": 3.4, "rsi_prev": 43, "rsi_current": 45, "volume": 19000000000, "sentiment": "Positive", "driver": "Strong bounce on elevated volume; semis leading tech recovery"}
   },
   "crypto": {
-    "total_mcap": 1670000000000,
-    "TOTAL3": 570000000000,
-    "BTC.D": 54.0,
-    "USDT.D": 10.2,
-    "USDC.D": 4.1,
-    "OTHERS": 31.7,
-    "ETHBTC": 0.0325,
-    "BTC": {"price": 45200, "change": 0.8, "rsi_prev": 34, "rsi_current": 46, "volume_total": 45000000000, "volume_onchain": 5000000000, "volume_perps": 30000000000, "sentiment": "Neutral", "driver": "Holding gains amid extreme fear (12); BTC.D rising"},
-    "ETH": {"price": 1470, "change": -0.5, "rsi_prev": 44, "rsi_current": 44, "volume_total": 8000000000, "volume_onchain": 1500000000, "volume_perps": 5000000000, "sentiment": "Neutral", "driver": "Mild underperformance vs BTC; ETHBTC soft"},
-    "SOL": {"price": 57.3, "change": 0.0, "rsi_prev": 40, "rsi_current": 44, "volume_total": 2200000000, "volume_onchain": 300000000, "volume_perps": 800000000, "sentiment": "Neutral", "driver": "Flat with broader market; no major catalyst"},
-    "SUI": {"price": 0.55, "change": -2.3, "rsi_prev": 40, "rsi_current": 40, "volume_total": 150000000, "volume_onchain": null, "volume_perps": 50000000, "sentiment": "Negative", "driver": "Alts lagging; daily RSI soft near 40"},
-    "SEI": {"price": 0.0298, "change": 1.3, "rsi_prev": 46, "rsi_current": 46, "volume_total": 15000000, "volume_onchain": null, "volume_perps": 4000000, "sentiment": "Positive", "driver": "Outperforming on light volume; thin market"}
+    "total_mcap": 1760000000000,
+    "TOTAL3": 580000000000,
+    "BTC.D": 53.8,
+    "USDT.D": 9.7,
+    "USDC.D": 3.9,
+    "OTHERS": 36.0,
+    "ETHBTC": 0.0322,
+    "BTC": {"price": 47050, "change": 3.9, "rsi_prev": 34, "rsi_current": 42, "volume_total": 34000000000, "volume_onchain": 5000000000, "volume_perps": 25000000000, "sentiment": "Positive", "driver": "Short squeeze bounce amid Extreme Fear"},
+    "ETH": {"price": 1514, "change": 2.6, "rsi_prev": 45, "rsi_current": 47, "volume_total": 12000000000, "volume_onchain": 2000000000, "volume_perps": 8000000000, "sentiment": "Neutral", "driver": "Lagging BTC; ETHBTC soft"},
+    "SOL": {"price": 59.3, "change": 3.1, "rsi_prev": 41, "rsi_current": 44, "volume_total": 3800000000, "volume_onchain": 400000000, "volume_perps": 1000000000, "sentiment": "Positive", "driver": "Broad crypto recovery"},
+    "SUI": {"price": 0.57, "change": 4.0, "rsi_prev": 40, "rsi_current": 44, "volume_total": 270000000, "volume_onchain": null, "volume_perps": 50000000, "sentiment": "Positive", "driver": "Alt bounce with risk-on tape"},
+    "SEI": {"price": 0.0303, "change": 1.7, "rsi_prev": 46, "rsi_current": 46, "volume_total": 22000000, "volume_onchain": null, "volume_perps": 8000000, "sentiment": "Neutral", "driver": "Mild gains on thin volume"}
   },
-  "takeaways": ["Risk-off equities: NVDA -4.5% leads tech dump after Congress passes export controls bill for China AI chips (heading to Trump)", "Crypto mixed: BTC +0.8% to $45.2k holds amid Extreme Fear (12); alts soft, BTC.D ~54%", "Unusual: NVDA heavy put options flow and volume; crypto Fear & Greed remains extreme"]
+  "takeaways": ["Risk-on session: equities higher with VIX down sharply; crypto bouncing (BTC +3.9%) on short liquidations", "NVDA +3.4% leads on extreme options activity and elevated share volume", "Fear & Greed still Extreme Fear despite the bounce"]
 }
