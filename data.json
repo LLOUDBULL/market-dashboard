@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "mood": "risk-on",
   "stocks": {
-    "SPX": {"price": 7360, "change": 0.59},
-    "SPY": {"price": 732.5, "change": 0.55},
-    "QQQ": {"price": 674.6, "change": 0.82},
-    "VIX": {"price": 15.88, "change": -8.5},
-    "TSLA": {"price": 393.6, "change": 0.4, "rsi_prev": 55, "rsi_current": 55, "volume": 5700000000, "sentiment": "Neutral", "driver": "Mild gains with broader market; no major company-specific news"},
-    "NVDA": {"price": 139.5, "change": 3.4, "rsi_prev": 43, "rsi_current": 45, "volume": 19000000000, "sentiment": "Positive", "driver": "Strong bounce on elevated volume; semis leading tech recovery"}
+    "SPX": {"price": 7433, "change": 0.74},
+    "SPY": {"price": 740.0, "change": 0.75},
+    "QQQ": {"price": 679.8, "change": 0.38},
+    "VIX": {"price": 14.85, "change": -5.0},
+    "TSLA": {"price": 392.8, "change": -0.3, "rsi_prev": 55, "rsi_current": 55, "volume": 5100000000, "sentiment": "Neutral", "driver": "Slight dip in low-volume holiday session; no major news"},
+    "NVDA": {"price": 140.9, "change": 0.1, "rsi_prev": 47, "rsi_current": 47, "volume": 16000000000, "sentiment": "Neutral", "driver": "Flat on thin holiday volume; semis mixed"}
   },
   "crypto": {
-    "total_mcap": 1760000000000,
-    "TOTAL3": 580000000000,
-    "BTC.D": 53.8,
+    "total_mcap": 1740000000000,
+    "TOTAL3": 575000000000,
+    "BTC.D": 56.1,
     "USDT.D": 9.7,
-    "USDC.D": 3.9,
-    "OTHERS": 36.0,
-    "ETHBTC": 0.0322,
-    "BTC": {"price": 47050, "change": 3.9, "rsi_prev": 34, "rsi_current": 42, "volume_total": 34000000000, "volume_onchain": 5000000000, "volume_perps": 25000000000, "sentiment": "Positive", "driver": "Short squeeze bounce amid Extreme Fear"},
-    "ETH": {"price": 1514, "change": 2.6, "rsi_prev": 45, "rsi_current": 47, "volume_total": 12000000000, "volume_onchain": 2000000000, "volume_perps": 8000000000, "sentiment": "Neutral", "driver": "Lagging BTC; ETHBTC soft"},
-    "SOL": {"price": 59.3, "change": 3.1, "rsi_prev": 41, "rsi_current": 44, "volume_total": 3800000000, "volume_onchain": 400000000, "volume_perps": 1000000000, "sentiment": "Positive", "driver": "Broad crypto recovery"},
-    "SUI": {"price": 0.57, "change": 4.0, "rsi_prev": 40, "rsi_current": 44, "volume_total": 270000000, "volume_onchain": null, "volume_perps": 50000000, "sentiment": "Positive", "driver": "Alt bounce with risk-on tape"},
-    "SEI": {"price": 0.0303, "change": 1.7, "rsi_prev": 46, "rsi_current": 46, "volume_total": 22000000, "volume_onchain": null, "volume_perps": 8000000, "sentiment": "Neutral", "driver": "Mild gains on thin volume"}
+    "USDC.D": 4.0,
+    "OTHERS": 33.5,
+    "ETHBTC": 0.0318,
+    "BTC": {"price": 48300, "change": 2.8, "rsi_prev": 42, "rsi_current": 45, "volume_total": 32000000000, "volume_onchain": 4500000000, "volume_perps": 23000000000, "sentiment": "Positive", "driver": "Bounce continues on risk-on equity tape"},
+    "ETH": {"price": 1535, "change": 1.4, "rsi_prev": 47, "rsi_current": 48, "volume_total": 11000000000, "volume_onchain": 1800000000, "volume_perps": 7000000000, "sentiment": "Neutral", "driver": "Underperforms BTC slightly"},
+    "SOL": {"price": 59.9, "change": 0.8, "rsi_prev": 44, "rsi_current": 45, "volume_total": 3000000000, "volume_onchain": 350000000, "volume_perps": 900000000, "sentiment": "Neutral", "driver": "Mild gains with market"},
+    "SUI": {"price": 0.572, "change": 0.3, "rsi_prev": 44, "rsi_current": 44, "volume_total": 200000000, "volume_onchain": null, "volume_perps": 40000000, "sentiment": "Neutral", "driver": "Quiet session"},
+    "SEI": {"price": 0.0305, "change": 0.5, "rsi_prev": 43, "rsi_current": 44, "volume_total": 25000000, "volume_onchain": null, "volume_perps": 15000000, "sentiment": "Neutral", "driver": "Thin volume, little movement"}
   },
-  "takeaways": ["Risk-on session: equities higher with VIX down sharply; crypto bouncing (BTC +3.9%) on short liquidations", "NVDA +3.4% leads on extreme options activity and elevated share volume", "Fear & Greed still Extreme Fear despite the bounce"]
+  "takeaways": ["Risk-on holiday session: SPX +0.74% on US-China trade truce extension, VIX down sharply to ~14.85", "Crypto follows equities higher with BTC +2.8%; volumes muted across assets", "TSLA and NVDA near flat on low holiday volume; no extreme RSI or options noted"]
 }
