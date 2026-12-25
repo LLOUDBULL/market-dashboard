@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "mood": "risk-on",
+  "stocks": {
+    "SPX": {"price": 7430.93, "change": 0.71},
+    "SPY": {"price": 740.23, "change": 0.79},
+    "QQQ": {"price": 680.84, "change": 0.53},
+    "VIX": {"price": 14.82, "change": -5.48},
+    "TSLA": {"price": 393.52, "change": -0.13, "rsi_prev": 55, "rsi_current": 55, "volume": 5400000000, "sentiment": "Neutral", "driver": "Slight dip in thin Christmas Eve volume; no major news"},
+    "NVDA": {"price": 141.83, "change": 0.72, "rsi_prev": 47, "rsi_current": 47, "volume": 16500000000, "sentiment": "Positive", "driver": "Modest gain on holiday tape; semis mixed late"}
+  },
+  "crypto": {
+    "total_mcap": 1850000000000,
+    "TOTAL3": 591500000000,
+    "BTC.D": 54.0,
+    "USDT.D": 9.2,
+    "USDC.D": 3.7,
+    "OTHERS": 33.1,
+    "ETHBTC": 0.0319,
+    "BTC": {"price": 49400, "change": 2.0, "rsi_prev": 45, "rsi_current": 48, "volume_total": 30000000000, "volume_onchain": 4000000000, "volume_perps": 22000000000, "sentiment": "Positive", "driver": "Holiday bounce continues amid low fear"},
+    "ETH": {"price": 1575, "change": 2.5, "rsi_prev": 48, "rsi_current": 50, "volume_total": 9500000000, "volume_onchain": 1600000000, "volume_perps": 6500000000, "sentiment": "Positive", "driver": "Follows BTC higher"},
+    "SOL": {"price": 61.0, "change": 1.8, "rsi_prev": 45, "rsi_current": 47, "volume_total": 2200000000, "volume_onchain": 300000000, "volume_perps": 800000000, "sentiment": "Positive", "driver": "Mild gains with broader market"},
+    "SUI": {"price": 0.585, "change": 1.9, "rsi_prev": 44, "rsi_current": 45, "volume_total": 200000000, "volume_onchain": null, "volume_perps": 390000000, "sentiment": "Neutral", "driver": "Quiet holiday trade"},
+    "SEI": {"price": 0.0307, "change": 1.7, "rsi_prev": 44, "rsi_current": 45, "volume_total": 18000000, "volume_onchain": null, "volume_perps": 33000000, "sentiment": "Neutral", "driver": "Thin volume, modest uptick"}
+  },
+  "takeaways": ["Risk-on Christmas Eve close: SPX +0.71% on trade truce, VIX down to 14.82; markets closed Dec 25", "Crypto up with BTC ~$49.4k (+2%); volumes subdued on holiday", "TSLA flat, NVDA modest gain on low volume; no extreme RSI"]
+}
