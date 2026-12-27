@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-27",
+  "mood": "risk-on",
+  "stocks": {
+    "SPX": {"price": 7430.93, "change": 0.71},
+    "SPY": {"price": 740.23, "change": 0.79},
+    "QQQ": {"price": 680.84, "change": 0.53},
+    "VIX": {"price": 14.82, "change": 0.0},
+    "TSLA": {"price": 393.52, "change": -0.13, "rsi_prev": 55, "rsi_current": 55, "volume": 5400000000, "sentiment": "Neutral", "driver": "Slight dip on thin holiday volume; Cybercab private delivery noted"},
+    "NVDA": {"price": 141.83, "change": 0.72, "rsi_prev": 47, "rsi_current": 48, "volume": 16500000000, "sentiment": "Positive", "driver": "Modest gain amid mixed semis; valuation debate continues"}
+  },
+  "crypto": {
+    "total_mcap": 1810000000000,
+    "TOTAL3": 593500000000,
+    "BTC.D": 55.5,
+    "USDT.D": 9.44,
+    "USDC.D": 3.85,
+    "OTHERS": 164600000000,
+    "ETHBTC": 0.03205,
+    "BTC": {"price": 50169, "change": 1.52, "rsi_prev": 48, "rsi_current": 50, "volume_total": 15600000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Positive", "driver": "Weekend bid toward $50k; Fear & Greed extreme fear"},
+    "ETH": {"price": 1607.67, "change": 1.87, "rsi_prev": 52, "rsi_current": 55, "volume_total": 5100000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Positive", "driver": "Outperforms BTC slightly; tracks broader crypto strength"},
+    "SOL": {"price": 61.11, "change": 1.45, "rsi_prev": 47, "rsi_current": 48, "volume_total": 1100000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Positive", "driver": "Steady gains with alts recovering"},
+    "SUI": {"price": 0.575, "change": 0.41, "rsi_prev": 43, "rsi_current": 44, "volume_total": 116000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Neutral", "driver": "Mild recovery from weekly lows; neutral RSI"},
+    "SEI": {"price": 0.0303, "change": -1.14, "rsi_prev": 44, "rsi_current": 43, "volume_total": 14700000, "volume_onchain": null, "volume_perps": 14710000, "sentiment": "Negative", "driver": "Soft on thin volume; continues underperformance"}
+  },
+  "takeaways": ["Risk-on holiday tape: equities closed higher Friday (SPX +0.71%), crypto BTC +1.5% toward $50k despite extreme fear", "Volumes light across the board; no extreme RSI or unusual options flagged", "Watch Monday open; TSLA Cybercab delivery and NVDA valuation debate ongoing"]
+}
