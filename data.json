@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "mood": "risk-on",
   "stocks": {
     "SPX": {"price": 7430.93, "change": 0.71},
     "SPY": {"price": 740.23, "change": 0.79},
     "QQQ": {"price": 680.84, "change": 0.53},
-    "VIX": {"price": 14.82, "change": 0},
-    "TSLA": {"price": 393.52, "change": -0.13, "rsi_prev": 55, "rsi_current": 55, "volume": 5400000000, "sentiment": "Neutral", "driver": "Flat on thin Christmas Eve volume; no fresh catalyst"},
-    "NVDA": {"price": 141.83, "change": 0.72, "rsi_prev": 47, "rsi_current": 47, "volume": 16500000000, "sentiment": "Positive", "driver": "Modest gain with semis mixed; holiday tape support"}
+    "VIX": {"price": 14.82, "change": 0.0},
+    "TSLA": {"price": 393.52, "change": -0.13, "rsi_prev": 55, "rsi_current": 55, "volume": 5400000000, "sentiment": "Neutral", "driver": "Slight dip on thin holiday volume; Cybercab private delivery noted"},
+    "NVDA": {"price": 141.83, "change": 0.72, "rsi_prev": 47, "rsi_current": 48, "volume": 16500000000, "sentiment": "Positive", "driver": "Modest gain amid mixed semis; valuation debate continues"}
   },
   "crypto": {
-    "total_mcap": 1780000000000,
-    "TOTAL3": 580000000000,
+    "total_mcap": 1810000000000,
+    "TOTAL3": 593500000000,
     "BTC.D": 55.5,
-    "USDT.D": 9.5,
-    "USDC.D": 3.9,
-    "OTHERS": 31.1,
-    "ETHBTC": 0.032,
-    "BTC": {"price": 49450, "change": 0.2, "rsi_prev": 48, "rsi_current": 48, "volume_total": 18000000000, "volume_onchain": 3000000000, "volume_perps": 15000000000, "sentiment": "Neutral", "driver": "Mild holiday bid; low-fear consolidation"},
-    "ETH": {"price": 1580, "change": 0.3, "rsi_prev": 50, "rsi_current": 50, "volume_total": 6000000000, "volume_onchain": 1500000000, "volume_perps": 4500000000, "sentiment": "Neutral", "driver": "Tracks BTC higher on light volume"},
-    "SOL": {"price": 60.2, "change": -1.2, "rsi_prev": 47, "rsi_current": 46, "volume_total": 1400000000, "volume_onchain": 200000000, "volume_perps": 800000000, "sentiment": "Negative", "driver": "Slight pullback with alts softer"},
-    "SUI": {"price": 0.572, "change": -1.6, "rsi_prev": 45, "rsi_current": 44, "volume_total": 150000000, "volume_onchain": null, "volume_perps": 300000000, "sentiment": "Negative", "driver": "Quiet holiday drift lower"},
-    "SEI": {"price": 0.0304, "change": -0.9, "rsi_prev": 45, "rsi_current": 39, "volume_total": 13000000, "volume_onchain": null, "volume_perps": 20000000, "sentiment": "Neutral", "driver": "Thin volume, market-wide softness"}
+    "USDT.D": 9.44,
+    "USDC.D": 3.85,
+    "OTHERS": 164600000000,
+    "ETHBTC": 0.03205,
+    "BTC": {"price": 50169, "change": 1.52, "rsi_prev": 48, "rsi_current": 50, "volume_total": 15600000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Positive", "driver": "Weekend bid toward $50k; Fear & Greed extreme fear"},
+    "ETH": {"price": 1607.67, "change": 1.87, "rsi_prev": 52, "rsi_current": 55, "volume_total": 5100000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Positive", "driver": "Outperforms BTC slightly; tracks broader crypto strength"},
+    "SOL": {"price": 61.11, "change": 1.45, "rsi_prev": 47, "rsi_current": 48, "volume_total": 1100000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Positive", "driver": "Steady gains with alts recovering"},
+    "SUI": {"price": 0.575, "change": 0.41, "rsi_prev": 43, "rsi_current": 44, "volume_total": 116000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Neutral", "driver": "Mild recovery from weekly lows; neutral RSI"},
+    "SEI": {"price": 0.0303, "change": -1.14, "rsi_prev": 44, "rsi_current": 43, "volume_total": 14700000, "volume_onchain": null, "volume_perps": 14710000, "sentiment": "Negative", "driver": "Soft on thin volume; continues underperformance"}
   },
-  "takeaways": ["Markets closed Dec 26; Friday close held risk-on with SPX +0.71% and VIX at 14.8", "Crypto mostly flat-to-soft (BTC +0.2%, SOL -1.2%); volumes light on holiday", "No extreme RSI/options; SEI RSI dipped toward 39 on low activity"]
+  "takeaways": ["Risk-on holiday tape: equities closed higher Friday (SPX +0.71%), crypto BTC +1.5% toward $50k despite extreme fear", "Volumes light across the board; no extreme RSI or unusual options flagged", "Watch Monday open; TSLA Cybercab delivery and NVDA valuation debate ongoing"]
 }
