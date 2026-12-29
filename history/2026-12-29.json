@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-29",
+  "mood": "risk-off",
+  "stocks": {
+    "SPX": {"price": 7390, "change": -0.39},
+    "SPY": {"price": 735.5, "change": -0.4},
+    "QQQ": {"price": 675, "change": -0.65},
+    "VIX": {"price": 15.6, "change": 1.3},
+    "TSLA": {"price": 384, "change": -0.5, "rsi_prev": 51, "rsi_current": 50, "volume": 4500000000, "sentiment": "Neutral", "driver": "Slightly lower on continued chip export concerns and light holiday volume"},
+    "NVDA": {"price": 140, "change": -1.4, "rsi_prev": 50, "rsi_current": 48, "volume": 14000000000, "sentiment": "Negative", "driver": "Weaker on rising yields and China chip restriction headlines"}
+  },
+  "crypto": {
+    "total_mcap": 1730000000000,
+    "TOTAL3": 580000000000,
+    "BTC.D": 55.9,
+    "USDT.D": 9.8,
+    "USDC.D": 4.0,
+    "OTHERS": 160000000000,
+    "ETHBTC": 0.032,
+    "BTC": {"price": 47800, "change": -1.5, "rsi_prev": 47, "rsi_current": 45, "volume_total": 21000000000, "volume_onchain": null, "volume_perps": 34000000000, "sentiment": "Negative", "driver": "Continued pullback amid risk-off equities and extreme fear"},
+    "ETH": {"price": 1530, "change": -1.2, "rsi_prev": 50, "rsi_current": 48, "volume_total": 7000000000, "volume_onchain": null, "volume_perps": 18000000000, "sentiment": "Negative", "driver": "Tracks BTC lower in soft crypto tape"},
+    "SOL": {"price": 59, "change": -0.5, "rsi_prev": 44, "rsi_current": 43, "volume_total": 1400000000, "volume_onchain": null, "volume_perps": 3100000000, "sentiment": "Neutral", "driver": "Relative resilience vs majors on light volume"},
+    "SUI": {"price": 0.545, "change": -0.3, "rsi_prev": 42, "rsi_current": 40, "volume_total": 300000000, "volume_onchain": null, "volume_perps": 330000000, "sentiment": "Neutral", "driver": "Stabilizes after recent weakness"},
+    "SEI": {"price": 0.029, "change": 1.7, "rsi_prev": 32, "rsi_current": 35, "volume_total": 15000000, "volume_onchain": null, "volume_perps": 4000000, "sentiment": "Positive", "driver": "Bounce from lows near support on modest volume"}
+  },
+  "takeaways": ["Risk-off: equities lower with VIX up, NVDA weakest major on chip/yields pressure", "Crypto continues soft, BTC -1.5% with dominance stable; SEI shows relative strength", "Watch FOMC minutes Dec 30 and any further China policy headlines"]
+}
