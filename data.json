@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "mood": "risk-off",
   "stocks": {
-    "SPX": {"price": 7419.99, "change": -0.15},
-    "SPY": {"price": 738.85, "change": -0.19},
-    "QQQ": {"price": 678.29, "change": -0.37},
-    "VIX": {"price": 15.62, "change": 5.39},
-    "TSLA": {"price": 384.47, "change": -2.30, "rsi_prev": 55, "rsi_current": 51, "volume": 6400000000, "sentiment": "Negative", "driver": "Down on China chip curbs and Cuba strike headlines; light volume"},
-    "NVDA": {"price": 141.99, "change": 0.11, "rsi_prev": 47, "rsi_current": 50, "volume": 15000000000, "sentiment": "Neutral", "driver": "Flat after early pressure from chip export curbs; recovers modestly"}
+    "SPX": {"price": 7390, "change": -0.39},
+    "SPY": {"price": 735.5, "change": -0.4},
+    "QQQ": {"price": 675, "change": -0.65},
+    "VIX": {"price": 15.6, "change": 1.3},
+    "TSLA": {"price": 384, "change": -0.5, "rsi_prev": 51, "rsi_current": 50, "volume": 4500000000, "sentiment": "Neutral", "driver": "Slightly lower on continued chip export concerns and light holiday volume"},
+    "NVDA": {"price": 140, "change": -1.4, "rsi_prev": 50, "rsi_current": 48, "volume": 14000000000, "sentiment": "Negative", "driver": "Weaker on rising yields and China chip restriction headlines"}
   },
   "crypto": {
-    "total_mcap": 1790000000000,
-    "TOTAL3": 580600000000,
-    "BTC.D": 54.5,
-    "USDT.D": 9.5,
-    "USDC.D": 3.9,
-    "OTHERS": 159000000000,
-    "ETHBTC": 0.0319,
-    "BTC": {"price": 48500, "change": -3.3, "rsi_prev": 48, "rsi_current": 47, "volume_total": 22000000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Negative", "driver": "Pullback on risk-off spillover from equities; extreme fear persists"},
-    "ETH": {"price": 1545, "change": -3.9, "rsi_prev": 52, "rsi_current": 50, "volume_total": 7300000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Negative", "driver": "Lags BTC slightly amid broader crypto weakness"},
-    "SOL": {"price": 59.1, "change": -3.3, "rsi_prev": 45, "rsi_current": 44, "volume_total": 1600000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Negative", "driver": "Follows majors lower on risk-off tape"},
-    "SUI": {"price": 0.545, "change": -5.0, "rsi_prev": 43, "rsi_current": 42, "volume_total": 180000000, "volume_onchain": null, "volume_perps": null, "sentiment": "Negative", "driver": "Underperforms in alt weakness"},
-    "SEI": {"price": 0.0285, "change": -5.6, "rsi_prev": 35, "rsi_current": 32, "volume_total": 16700000, "volume_onchain": null, "volume_perps": null, "sentiment": "Negative", "driver": "Continues soft action near lows; thin volume"}
+    "total_mcap": 1730000000000,
+    "TOTAL3": 580000000000,
+    "BTC.D": 55.9,
+    "USDT.D": 9.8,
+    "USDC.D": 4.0,
+    "OTHERS": 160000000000,
+    "ETHBTC": 0.032,
+    "BTC": {"price": 47800, "change": -1.5, "rsi_prev": 47, "rsi_current": 45, "volume_total": 21000000000, "volume_onchain": null, "volume_perps": 34000000000, "sentiment": "Negative", "driver": "Continued pullback amid risk-off equities and extreme fear"},
+    "ETH": {"price": 1530, "change": -1.2, "rsi_prev": 50, "rsi_current": 48, "volume_total": 7000000000, "volume_onchain": null, "volume_perps": 18000000000, "sentiment": "Negative", "driver": "Tracks BTC lower in soft crypto tape"},
+    "SOL": {"price": 59, "change": -0.5, "rsi_prev": 44, "rsi_current": 43, "volume_total": 1400000000, "volume_onchain": null, "volume_perps": 3100000000, "sentiment": "Neutral", "driver": "Relative resilience vs majors on light volume"},
+    "SUI": {"price": 0.545, "change": -0.3, "rsi_prev": 42, "rsi_current": 40, "volume_total": 300000000, "volume_onchain": null, "volume_perps": 330000000, "sentiment": "Neutral", "driver": "Stabilizes after recent weakness"},
+    "SEI": {"price": 0.029, "change": 1.7, "rsi_prev": 32, "rsi_current": 35, "volume_total": 15000000, "volume_onchain": null, "volume_perps": 4000000, "sentiment": "Positive", "driver": "Bounce from lows near support on modest volume"}
   },
-  "takeaways": ["Risk-off open: SPX/QQQ lower on China chip curbs and Cuba strikes, VIX +5.4%, crypto BTC -3.3% with extreme fear", "TSLA -2.3% leads major weakness; NVDA flat after early dip; volumes below average across equities", "Crypto broad red, SEI near oversold; watch for equity close and any chip policy updates"]
+  "takeaways": ["Risk-off: equities lower with VIX up, NVDA weakest major on chip/yields pressure", "Crypto continues soft, BTC -1.5% with dominance stable; SEI shows relative strength", "Watch FOMC minutes Dec 30 and any further China policy headlines"]
 }
