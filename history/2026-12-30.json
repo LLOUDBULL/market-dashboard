@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-30",
+  "mood": "risk-off",
+  "stocks": {
+    "SPX": {"price": 7311, "change": -1.11},
+    "SPY": {"price": 727.5, "change": -1.2},
+    "QQQ": {"price": 666, "change": -1.3},
+    "VIX": {"price": 17.2, "change": 10.5},
+    "TSLA": {"price": 384, "change": -0.2, "rsi_prev": 51, "rsi_current": 50.5, "volume": 4800000000, "sentiment": "Neutral", "driver": "Holds flat amid broad selloff; relative strength vs tech peers"},
+    "NVDA": {"price": 136, "change": -3.0, "rsi_prev": 46, "rsi_current": 45, "volume": 15000000000, "sentiment": "Negative", "driver": "Leads declines on tech weakness, elevated yields, and heavy put flow"}
+  },
+  "crypto": {
+    "total_mcap": 1780000000000,
+    "TOTAL3": 580000000000,
+    "BTC.D": 54.5,
+    "USDT.D": 9.7,
+    "USDC.D": 3.9,
+    "OTHERS": 161000000000,
+    "ETHBTC": 0.0322,
+    "BTC": {"price": 48350, "change": 0.8, "rsi_prev": 45, "rsi_current": 46, "volume_total": 22000000000, "volume_onchain": null, "volume_perps": 35000000000, "sentiment": "Neutral", "driver": "Modest bounce despite equity risk-off; extreme fear persists"},
+    "ETH": {"price": 1558, "change": 1.6, "rsi_prev": 48, "rsi_current": 50, "volume_total": 7500000000, "volume_onchain": null, "volume_perps": 18000000000, "sentiment": "Positive", "driver": "Outperforms BTC slightly; ETHBTC ratio ticking higher"},
+    "SOL": {"price": 58.7, "change": -0.3, "rsi_prev": 43, "rsi_current": 43, "volume_total": 1500000000, "volume_onchain": null, "volume_perps": 3000000000, "sentiment": "Neutral", "driver": "Slightly soft on light volume; lags majors"},
+    "SUI": {"price": 0.54, "change": -1.2, "rsi_prev": 40, "rsi_current": 37, "volume_total": 180000000, "volume_onchain": null, "volume_perps": 320000000, "sentiment": "Negative", "driver": "Continued weakness near recent lows"},
+    "SEI": {"price": 0.0292, "change": 0.6, "rsi_prev": 38, "rsi_current": 39, "volume_total": 12000000, "volume_onchain": null, "volume_perps": 5000000, "sentiment": "Neutral", "driver": "Modest bounce from support on low volume"}
+  },
+  "takeaways": ["Risk-off: equities down ~1% with VIX +10%, NVDA -3% leads tech drag amid heavy options activity", "Crypto mixed: BTC/ETH green while alts soft; dominance stable", "FOMC minutes today as key catalyst; watch for yield reaction"]
+}
