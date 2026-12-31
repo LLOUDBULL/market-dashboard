@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-31",
+  "mood": "risk-off",
+  "stocks": {
+    "SPX": {"price": 7254, "change": -1.06},
+    "SPY": {"price": 721.3, "change": -1.14},
+    "QQQ": {"price": 660.2, "change": -1.42},
+    "VIX": {"price": 18.33, "change": 8.98},
+    "TSLA": {"price": 387.5, "change": -0.01, "rsi_prev": 52, "rsi_current": 52, "volume": 5600000000, "sentiment": "Neutral", "driver": "Flat amid broad equity selloff; holds relative strength"},
+    "NVDA": {"price": 134.1, "change": -1.9, "rsi_prev": 44, "rsi_current": 43, "volume": 12300000000, "sentiment": "Negative", "driver": "Leads tech declines on yield spike and Iran risk premium"}
+  },
+  "crypto": {
+    "total_mcap": 1770000000000,
+    "TOTAL3": 585200000000,
+    "BTC.D": 55.96,
+    "USDT.D": 9.57,
+    "USDC.D": 3.90,
+    "OTHERS": 164900000000,
+    "ETHBTC": 0.0322,
+    "BTC": {"price": 49200, "change": 1.5, "rsi_prev": 46, "rsi_current": 48, "volume_total": 33000000000, "volume_onchain": null, "volume_perps": 40000000000, "sentiment": "Positive", "driver": "Green while stocks sell off; decoupling on extreme fear"},
+    "ETH": {"price": 1585, "change": 1.2, "rsi_prev": 50, "rsi_current": 51, "volume_total": 10700000000, "volume_onchain": null, "volume_perps": 20000000000, "sentiment": "Positive", "driver": "Tracks BTC higher; ETHBTC stable"},
+    "SOL": {"price": 59.2, "change": 0.7, "rsi_prev": 43, "rsi_current": 44, "volume_total": 3300000000, "volume_onchain": null, "volume_perps": 4000000000, "sentiment": "Neutral", "driver": "Mild gains on normal volume"},
+    "SUI": {"price": 0.546, "change": 0.5, "rsi_prev": 37, "rsi_current": 38, "volume_total": 325000000, "volume_onchain": null, "volume_perps": 300000000, "sentiment": "Neutral", "driver": "Slight bounce from lows"},
+    "SEI": {"price": 0.0295, "change": 1.5, "rsi_prev": 39, "rsi_current": 41, "volume_total": 11000000, "volume_onchain": null, "volume_perps": 5000000, "sentiment": "Neutral", "driver": "Modest uptick on light volume"}
+  },
+  "takeaways": ["Risk-off: equities down ~1% on Iran oil spike and 10Y yield to 5.20%; VIX +9%", "Crypto resilient: BTC/ETH green while stocks sell; dominance firm near 56%", "NVDA leads tech drag with heavy volume; year-end positioning dominates"]
+}
