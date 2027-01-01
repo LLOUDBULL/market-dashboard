@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "mood": "risk-off",
   "stocks": {
-    "SPX": {"price": 7254, "change": -1.06},
-    "SPY": {"price": 721.3, "change": -1.14},
-    "QQQ": {"price": 660.2, "change": -1.42},
-    "VIX": {"price": 18.33, "change": 8.98},
-    "TSLA": {"price": 387.5, "change": -0.01, "rsi_prev": 52, "rsi_current": 52, "volume": 5600000000, "sentiment": "Neutral", "driver": "Flat amid broad equity selloff; holds relative strength"},
-    "NVDA": {"price": 134.1, "change": -1.9, "rsi_prev": 44, "rsi_current": 43, "volume": 12300000000, "sentiment": "Negative", "driver": "Leads tech declines on yield spike and Iran risk premium"}
+    "SPX": {"price": 7265.61, "change": -0.90},
+    "SPY": {"price": 723.41, "change": -0.85},
+    "QQQ": {"price": 662.52, "change": -1.06},
+    "VIX": {"price": 17.69, "change": 5.17},
+    "TSLA": {"price": 389.99, "change": 0.63, "rsi_prev": 52, "rsi_current": 55, "volume": 9500000000, "sentiment": "Neutral", "driver": "Lone Mag7 gainer on Optimus buzz amid year-end selloff"},
+    "NVDA": {"price": 134.85, "change": -1.33, "rsi_prev": 44, "rsi_current": 43, "volume": 18900000000, "sentiment": "Negative", "driver": "Leads tech lower on yield spike and risk-off flows"}
   },
   "crypto": {
-    "total_mcap": 1770000000000,
-    "TOTAL3": 585200000000,
-    "BTC.D": 55.96,
-    "USDT.D": 9.57,
-    "USDC.D": 3.90,
-    "OTHERS": 164900000000,
-    "ETHBTC": 0.0322,
-    "BTC": {"price": 49200, "change": 1.5, "rsi_prev": 46, "rsi_current": 48, "volume_total": 33000000000, "volume_onchain": null, "volume_perps": 40000000000, "sentiment": "Positive", "driver": "Green while stocks sell off; decoupling on extreme fear"},
-    "ETH": {"price": 1585, "change": 1.2, "rsi_prev": 50, "rsi_current": 51, "volume_total": 10700000000, "volume_onchain": null, "volume_perps": 20000000000, "sentiment": "Positive", "driver": "Tracks BTC higher; ETHBTC stable"},
-    "SOL": {"price": 59.2, "change": 0.7, "rsi_prev": 43, "rsi_current": 44, "volume_total": 3300000000, "volume_onchain": null, "volume_perps": 4000000000, "sentiment": "Neutral", "driver": "Mild gains on normal volume"},
-    "SUI": {"price": 0.546, "change": 0.5, "rsi_prev": 37, "rsi_current": 38, "volume_total": 325000000, "volume_onchain": null, "volume_perps": 300000000, "sentiment": "Neutral", "driver": "Slight bounce from lows"},
-    "SEI": {"price": 0.0295, "change": 1.5, "rsi_prev": 39, "rsi_current": 41, "volume_total": 11000000, "volume_onchain": null, "volume_perps": 5000000, "sentiment": "Neutral", "driver": "Modest uptick on light volume"}
+    "total_mcap": 1840000000000,
+    "TOTAL3": 590000000000,
+    "BTC.D": 53.5,
+    "USDT.D": 9.4,
+    "USDC.D": 3.8,
+    "OTHERS": 170000000000,
+    "ETHBTC": 0.0328,
+    "BTC": {"price": 49050, "change": -0.4, "rsi_prev": 48, "rsi_current": 48.5, "volume_total": 16000000000, "volume_onchain": null, "volume_perps": 25000000000, "sentiment": "Neutral", "driver": "Mild pullback on holiday volumes; holds near 49k"},
+    "ETH": {"price": 1611, "change": 1.5, "rsi_prev": 51, "rsi_current": 54, "volume_total": 5500000000, "volume_onchain": null, "volume_perps": 15000000000, "sentiment": "Positive", "driver": "Outperforms BTC; ETHBTC ticks higher"},
+    "SOL": {"price": 60.7, "change": 2.3, "rsi_prev": 44, "rsi_current": 46, "volume_total": 1400000000, "volume_onchain": null, "volume_perps": 3000000000, "sentiment": "Positive", "driver": "Strong relative gains on normal volume"},
+    "SUI": {"price": 0.56, "change": 2.3, "rsi_prev": 38, "rsi_current": 40, "volume_total": 150000000, "volume_onchain": null, "volume_perps": 200000000, "sentiment": "Neutral", "driver": "Bounce continues from recent lows"},
+    "SEI": {"price": 0.030, "change": 2.1, "rsi_prev": 41, "rsi_current": 42, "volume_total": 13000000, "volume_onchain": null, "volume_perps": 5000000, "sentiment": "Neutral", "driver": "Modest uptick on light volume"}
   },
-  "takeaways": ["Risk-off: equities down ~1% on Iran oil spike and 10Y yield to 5.20%; VIX +9%", "Crypto resilient: BTC/ETH green while stocks sell; dominance firm near 56%", "NVDA leads tech drag with heavy volume; year-end positioning dominates"]
+  "takeaways": ["Risk-off holiday close: equities down ~0.9% on yields/oil; VIX 17.69", "Crypto mixed: BTC flat/soft, alts green; total mcap ~$1.84T", "NVDA weak on volume; TSLA relative strength; markets closed New Year's Day"]
 }
